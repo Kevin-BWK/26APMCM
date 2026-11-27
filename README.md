@@ -86,6 +86,7 @@ results/q1/    精选的现行指标、冻结配置、索引与历史验证证�
 - [图—模型拓扑检查](results/q1/run13_deliver_20261127_170631/figure_model_consistency.json)
 - [Q1 回传包](results/q1/run13_deliver_20261127_170631/Q1_FEEDBACK.md)
 - [同机复跑比较](results/q1/step6_comparison.json)
+- [问题一建模文档](docs/Q1_建模文档.md)：模型、参数、推导与评价口径（与冻结配置一致）
 
 完整模型、82,064 行审计和逐目标预测可由入口重新生成，不将多轮大文件重复提交。已跟踪与未跟踪产物及其哈希见 [产物清单](results/q1/artifact_manifest.json)。
 
@@ -184,7 +185,7 @@ Normalization uses the mean truth value of all eligible nonsaturated targets for
 
 The ten-heat delivery records 63,964 repaired points, 14,805 saturated points, and 82,064 audit rows. Valid-domain area coverage is approximately 99.39%–99.996%. Peak evaluation uses a fixed reference integration interval, without asserting one-to-one peak matching. Detection metrics describe synthetic injections and un-injected marking proxies, not real fault-classification accuracy.
 
-**Outputs:** [configuration](results/q1/run13_dev_20261127_170631/q1_config_frozen.json), [confirmation metrics](results/q1/run13_conf_20261127_170631/step4_metrics.csv), [confirmation summary](results/q1/run13_conf_20261127_170631/step4_summary.json), [ten-heat summary](results/q1/run13_deliver_20261127_170631/heat_summary.csv), [example surface](results/q1/run13_deliver_20261127_170631/figures/heat01_S1_surface.png), [topology checks](results/q1/run13_deliver_20261127_170631/figure_model_consistency.json), [feedback](results/q1/run13_deliver_20261127_170631/Q1_FEEDBACK.md), and [rerun comparison](results/q1/step6_comparison.json).
+**Outputs:** [configuration](results/q1/run13_dev_20261127_170631/q1_config_frozen.json), [confirmation metrics](results/q1/run13_conf_20261127_170631/step4_metrics.csv), [confirmation summary](results/q1/run13_conf_20261127_170631/step4_summary.json), [ten-heat summary](results/q1/run13_deliver_20261127_170631/heat_summary.csv), [example surface](results/q1/run13_deliver_20261127_170631/figures/heat01_S1_surface.png), [topology checks](results/q1/run13_deliver_20261127_170631/figure_model_consistency.json), [feedback](results/q1/run13_deliver_20261127_170631/Q1_FEEDBACK.md), and [rerun comparison](results/q1/step6_comparison.json). The full model specification is in the [Q1 modeling document](docs/Q1_建模文档.md).
 
 Full models, audit tables, and per-target predictions are regenerated rather than duplicated across Git history. The [artifact manifest](results/q1/artifact_manifest.json) records included and excluded files with hashes.
 

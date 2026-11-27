@@ -1,0 +1,109 @@
+{
+  "doc": "E:\\26亚太\\B题正式工作\\docs\\Q1_建模文档.md",
+  "frozen_config": "E:\\26亚太\\B题正式工作\\results\\q1\\run13_dev_20261127_170631\\q1_config_frozen.json",
+  "checks": [
+    {
+      "check": "kappa",
+      "expected": "κ=8",
+      "found": 8.0,
+      "pass": true
+    },
+    {
+      "check": "window",
+      "expected": "窗口 11",
+      "found": 11,
+      "pass": true
+    },
+    {
+      "check": "span",
+      "expected": "跨度 2",
+      "found": 2,
+      "pass": true
+    },
+    {
+      "check": "wavelength_gap",
+      "expected": "缺口 1",
+      "found": 1,
+      "pass": true
+    },
+    {
+      "check": "peak_match_closed",
+      "expected": "峰匹配关闭",
+      "found": "disabled_by_calibration",
+      "pass": true
+    },
+    {
+      "check": "main_model_S1",
+      "expected": "S1 主模型",
+      "found": "S1",
+      "pass": true
+    },
+    {
+      "check": "attachment1_sha",
+      "expected": "附件1 哈希",
+      "found": "present",
+      "pass": true
+    },
+    {
+      "check": "audit_rows",
+      "expected": 82064,
+      "found": 82064,
+      "pass": true
+    },
+    {
+      "check": "repaired",
+      "expected": 63964,
+      "found": 63964,
+      "pass": true
+    },
+    {
+      "check": "suspect",
+      "expected": 3295,
+      "found": 3295,
+      "pass": true
+    },
+    {
+      "check": "saturated",
+      "expected": 14805,
+      "found": 14805,
+      "pass": true
+    },
+    {
+      "check": "conf_S1",
+      "expected": 1.2091,
+      "found": 1.2091,
+      "pass": true
+    },
+    {
+      "check": "conf_S2",
+      "expected": 1.2213,
+      "found": 1.2213,
+      "pass": true
+    },
+    {
+      "check": "area_min",
+      "expected": 0.9939,
+      "found": 0.9939,
+      "pass": true
+    },
+    {
+      "check": "area_max",
+      "expected": 0.99996,
+      "found": 0.99996,
+      "pass": true
+    },
+    {
+      "check": "no_drive_path",
+      "expected": "无盘符路径",
+      "found": "ok",
+      "pass": true
+    },
+    {
+      "check": "no_cjk_root",
+      "expected": "无中文绝对路径",
+      "found": "ok",
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}
