@@ -1,0 +1,144 @@
+{
+  "step": 1,
+  "config": "E:\\26亚太\\B题正式工作\\code\\q1_config.json",
+  "config_version": "q1-step1-2026-11-27",
+  "started": "2026-11-27T14:25:10+08:00",
+  "ended": "2026-11-27T14:25:10+08:00",
+  "cases": [
+    {
+      "case": "C1",
+      "desc": "全饱和 4×5",
+      "got": {
+        "sat_count": 20,
+        "status_all_saturated": true,
+        "n_confirmed": 0,
+        "n_repaired": 0
+      },
+      "status": "saturated",
+      "pass": true,
+      "mismatches": []
+    },
+    {
+      "case": "C2",
+      "desc": "孤立有效点被饱和包围：邻域不足，不得判定、不得修复",
+      "got": {
+        "n_suspect": 0,
+        "n_repaired": 0,
+        "status_of_valid_point": "valid"
+      },
+      "status": "saturated",
+      "pass": true,
+      "mismatches": []
+    },
+    {
+      "case": "C3",
+      "desc": "整列仅一个有效点：可返回观测值，但不能生成面积单元",
+      "got": {
+        "segments": [
+          {
+            "len": 1,
+            "linear_only": false,
+            "can_area": false
+          }
+        ]
+      },
+      "status": "saturated",
+      "pass": true,
+      "mismatches": []
+    },
+    {
+      "case": "C4",
+      "desc": "合法两点段：允许线性，不得声称有曲率",
+      "got": {
+        "segments": [
+          {
+            "len": 2,
+            "linear_only": true,
+            "can_area": false
+          }
+        ]
+      },
+      "status": "saturated",
+      "pass": true,
+      "mismatches": []
+    },
+    {
+      "case": "C5",
+      "desc": "首帧为缺测：缺失端点不外推，判不可恢复",
+      "got": {
+        "n_repaired": 0,
+        "status_at_gap": "unrecoverable"
+      },
+      "status": "unrecoverable",
+      "pass": true,
+      "mismatches": []
+    },
+    {
+      "case": "C6",
+      "desc": "中间 1 帧缺测、两侧有效：线性修复，值=两侧均值，记录支撑",
+      "got": {
+        "n_repaired": 1,
+        "repaired_value": 30.0,
+        "support": [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "status_at_gap": "repaired"
+      },
+      "status": "valid",
+      "pass": true,
+      "mismatches": []
+    },
+    {
+      "case": "C7",
+      "desc": "连续 3 帧缺测：超过跨度上限 2，不修复",
+      "got": {
+        "n_repaired": 0,
+        "status_at_gap": "unrecoverable"
+      },
+      "status": "valid",
+      "pass": true,
+      "mismatches": []
+    },
+    {
+      "case": "C8",
+      "desc": "1 帧缺测但左邻为饱和：饱和为屏障，不得跨越修复",
+      "got": {
+        "n_repaired": 0,
+        "status_at_gap": "unrecoverable"
+      },
+      "status": "valid",
+      "pass": true,
+      "mismatches": []
+    },
+    {
+      "case": "C9",
+      "desc": "常数列（MAD=0）中注入单点尖峰：阈值不得退化为 0，应标 1 个疑似并升级为确认坏",
+      "got": {
+        "n_suspect": 1,
+        "suspect_at": [
+          3,
+          0
+        ],
+        "n_confirmed": 1,
+        "confirmed_at": [
+          3,
+          0
+        ],
+        "n_repaired": 1,
+        "repaired_value_is_interp": true
+      },
+      "status": "valid",
+      "pass": true,
+      "mismatches": []
+    }
+  ],
+  "all_pass": true,
+  "note": "预期值在实现之前写入脚本（EXPECTED），失败案例不改预期"
+}

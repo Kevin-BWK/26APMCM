@@ -1,0 +1,297 @@
+{
+  "step": 5,
+  "frozen": "run14_dev_20261127_171404",
+  "config_sha256": "a721ccea3a5717f7c3db686d55b0882865de237d3faa6b226b4417ae0bfe3bbf",
+  "params": {
+    "kappa": 8.0,
+    "window": 11,
+    "span": 2
+  },
+  "started": "2026-11-27T17:17:13+08:00",
+  "ended": "2026-11-27T17:19:21+08:00",
+  "heats": [
+    {
+      "heat": 1,
+      "file": "Attachment 1. Heat No. 6B03205.xlsb",
+      "rows": 1479,
+      "wav_first": 340.535,
+      "wav_last": 1027.963,
+      "duration_s": 739.0,
+      "saturated": 0,
+      "suspect": 265,
+      "confirmed": 5997,
+      "repaired": 5997,
+      "unrecoverable": 0,
+      "valid_area_fraction": 0.9998293052875892,
+      "elapsed_s": 14.5
+    },
+    {
+      "heat": 2,
+      "file": "Attachment 2. Heat No. 6B03206.xlsb",
+      "rows": 1311,
+      "wav_first": 340.535,
+      "wav_last": 1027.963,
+      "duration_s": 655.0,
+      "saturated": 13,
+      "suspect": 45,
+      "confirmed": 5911,
+      "repaired": 5911,
+      "unrecoverable": 0,
+      "valid_area_fraction": 0.9999487857537515,
+      "elapsed_s": 13.3
+    },
+    {
+      "heat": 3,
+      "file": "Attachment 3. Heat No. 6B03270.xlsb",
+      "rows": 1413,
+      "wav_first": 340.535,
+      "wav_last": 1027.963,
+      "duration_s": 706.0,
+      "saturated": 0,
+      "suspect": 580,
+      "confirmed": 7002,
+      "repaired": 7002,
+      "unrecoverable": 0,
+      "valid_area_fraction": 0.9995631105681925,
+      "elapsed_s": 14.6
+    },
+    {
+      "heat": 4,
+      "file": "Attachment 4. Heat No. 6B03271.xlsb",
+      "rows": 1420,
+      "wav_first": 340.535,
+      "wav_last": 1027.963,
+      "duration_s": 709.5,
+      "saturated": 10,
+      "suspect": 43,
+      "confirmed": 3065,
+      "repaired": 3065,
+      "unrecoverable": 0,
+      "valid_area_fraction": 0.9999606760021484,
+      "elapsed_s": 13.2
+    },
+    {
+      "heat": 5,
+      "file": "Attachment 5. Heat No. 6C02057.xlsb",
+      "rows": 775,
+      "wav_first": 339.39,
+      "wav_last": 1023.303,
+      "duration_s": 387.0,
+      "saturated": 4168,
+      "suspect": 1201,
+      "confirmed": 7484,
+      "repaired": 7484,
+      "unrecoverable": 0,
+      "valid_area_fraction": 0.9939321599720979,
+      "elapsed_s": 7.2
+    },
+    {
+      "heat": 6,
+      "file": "Attachment 6. Heat No. 6C02058.xlsb",
+      "rows": 1343,
+      "wav_first": 339.39,
+      "wav_last": 1023.303,
+      "duration_s": 671.0,
+      "saturated": 5805,
+      "suspect": 524,
+      "confirmed": 13965,
+      "repaired": 13965,
+      "unrecoverable": 0,
+      "valid_area_fraction": 0.9959678789989461,
+      "elapsed_s": 12.1
+    },
+    {
+      "heat": 7,
+      "file": "Attachment 7. Heat No. 6C02059.xlsb",
+      "rows": 1555,
+      "wav_first": 339.39,
+      "wav_last": 1023.303,
+      "duration_s": 777.0,
+      "saturated": 100,
+      "suspect": 85,
+      "confirmed": 3371,
+      "repaired": 3371,
+      "unrecoverable": 0,
+      "valid_area_fraction": 0.9998804526683073,
+      "elapsed_s": 14.0
+    },
+    {
+      "heat": 8,
+      "file": "Attachment 8. Heat No. 6C02060.xlsb",
+      "rows": 1373,
+      "wav_first": 339.39,
+      "wav_last": 1023.303,
+      "duration_s": 686.0,
+      "saturated": 326,
+      "suspect": 88,
+      "confirmed": 2884,
+      "repaired": 2884,
+      "unrecoverable": 0,
+      "valid_area_fraction": 0.9997015406018153,
+      "elapsed_s": 12.3
+    },
+    {
+      "heat": 9,
+      "file": "Attachment 9. Heat No. 6C02107.xlsb",
+      "rows": 1459,
+      "wav_first": 339.39,
+      "wav_last": 1023.303,
+      "duration_s": 729.0,
+      "saturated": 2110,
+      "suspect": 293,
+      "confirmed": 8179,
+      "repaired": 8179,
+      "unrecoverable": 0,
+      "valid_area_fraction": 0.9984232295632257,
+      "elapsed_s": 13.2
+    },
+    {
+      "heat": 10,
+      "file": "Attachment 10. Heat No. 6C02108.xlsb",
+      "rows": 1461,
+      "wav_first": 339.39,
+      "wav_last": 1023.303,
+      "duration_s": 730.0,
+      "saturated": 2273,
+      "suspect": 171,
+      "confirmed": 6106,
+      "repaired": 6106,
+      "unrecoverable": 0,
+      "valid_area_fraction": 0.9984369967829562,
+      "elapsed_s": 13.2
+    }
+  ],
+  "figures": [
+    {
+      "heat": 1,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.019923076923076922,
+      "quads_total": 25641,
+      "quads_drawn": 25458,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat01_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat01_S1_model.npz"
+    },
+    {
+      "heat": 2,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.005076923076923077,
+      "quads_total": 25641,
+      "quads_drawn": 25602,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat02_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat02_S1_model.npz"
+    },
+    {
+      "heat": 3,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.012923076923076923,
+      "quads_total": 25641,
+      "quads_drawn": 25527,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat03_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat03_S1_model.npz"
+    },
+    {
+      "heat": 4,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.005384615384615384,
+      "quads_total": 25641,
+      "quads_drawn": 25602,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat04_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat04_S1_model.npz"
+    },
+    {
+      "heat": 5,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.06769230769230769,
+      "quads_total": 25641,
+      "quads_drawn": 24722,
+      "query_ok_fraction": 0.9925,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat05_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat05_S1_model.npz"
+    },
+    {
+      "heat": 6,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.05269230769230769,
+      "quads_total": 25641,
+      "quads_drawn": 24907,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat06_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat06_S1_model.npz"
+    },
+    {
+      "heat": 7,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.011423076923076923,
+      "quads_total": 25641,
+      "quads_drawn": 25547,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat07_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat07_S1_model.npz"
+    },
+    {
+      "heat": 8,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.009346153846153846,
+      "quads_total": 25641,
+      "quads_drawn": 25537,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat08_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat08_S1_model.npz"
+    },
+    {
+      "heat": 9,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.03257692307692308,
+      "quads_total": 25641,
+      "quads_drawn": 25250,
+      "query_ok_fraction": 0.995,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat09_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat09_S1_model.npz"
+    },
+    {
+      "heat": 10,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.030615384615384614,
+      "quads_total": 25641,
+      "quads_drawn": 25296,
+      "query_ok_fraction": 0.9975,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat10_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat10_S1_model.npz"
+    }
+  ],
+  "audit_rows": 82064
+}

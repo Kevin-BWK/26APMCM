@@ -1,0 +1,119 @@
+{
+  "step": 3,
+  "config_version": "q1-step1-2026-11-27",
+  "code_hashes": {
+    "q1_config.json": "a7ff5f955d4f9b20d661dd9e47288c81e05646b862455036ee581c6719d2a881",
+    "q1_rules.py": "82aa4fd002fa6b93890b861ba026f046d11c69bf352a357061d1b68b9b5d6652",
+    "q1_io.py": "b030b4fef462543cae48e7d97487a9f562ed870fcadeb65219f29f60a382c583",
+    "q1_surface.py": "04f556818f11d846e60fe8691e9e650035d9980c50b4314dec7661bab44226fa",
+    "q1_step3_dev.py": "c42f16ba6afa07db43accdca872cdcc046b0a5fcdbe37084be4bc5b31ed9a6af"
+  },
+  "started": "2026-11-27T17:14:04+08:00",
+  "ended": "2026-11-27T17:15:11+08:00",
+  "dev_heats": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "seeds": [
+    20261126,
+    20261127,
+    20261128
+  ],
+  "holdout": {
+    "frames": {
+      "count": 40,
+      "min_gap": 3
+    },
+    "wavelength": {
+      "frames": 60,
+      "node_gap": 5,
+      "edge_margin": 4
+    },
+    "isolated": {
+      "count": 100,
+      "min_time_gap": 3
+    },
+    "gap2": {
+      "pairs": 20,
+      "min_gap_frames": 5,
+      "wav_stride": 8
+    },
+    "inject": {
+      "count": 200,
+      "amplitude_rel": [
+        0.5,
+        1.5
+      ],
+      "sign": "both"
+    }
+  },
+  "comparison": [
+    {
+      "config": "w11_k4",
+      "wav_best_nMAE_pct_mean": 1.2931070004485283,
+      "wav_S1_nMAE_pct_mean": 1.2931070004485283,
+      "wav_S2_nMAE_pct_mean": 1.3325642470168106,
+      "wav_cover_min": 0.8166666666666667,
+      "suspect_mean": 85759.0,
+      "repaired_mean": 187691.25,
+      "gap2_cover_mean": 0.7999999999999999
+    },
+    {
+      "config": "w11_k8",
+      "wav_best_nMAE_pct_mean": 1.2964906823544131,
+      "wav_S1_nMAE_pct_mean": 1.2964906823544131,
+      "wav_S2_nMAE_pct_mean": 1.3389813571142077,
+      "wav_cover_min": 0.8666666666666667,
+      "suspect_mean": 19609.75,
+      "repaired_mean": 161523.25,
+      "gap2_cover_mean": 0.91708984375
+    },
+    {
+      "config": "base_w11_k6_span2",
+      "wav_best_nMAE_pct_mean": 1.301791359698654,
+      "wav_S1_nMAE_pct_mean": 1.301791359698654,
+      "wav_S2_nMAE_pct_mean": 1.3436653722599654,
+      "wav_cover_min": 0.85,
+      "suspect_mean": 35712.5,
+      "repaired_mean": 165802.5,
+      "gap2_cover_mean": 0.877197265625
+    },
+    {
+      "config": "w11_span1",
+      "wav_best_nMAE_pct_mean": 1.301791359698654,
+      "wav_S1_nMAE_pct_mean": 1.301791359698654,
+      "wav_S2_nMAE_pct_mean": 1.3436653722599654,
+      "wav_cover_min": 0.85,
+      "suspect_mean": 35712.5,
+      "repaired_mean": 89833.0,
+      "gap2_cover_mean": 0.0
+    },
+    {
+      "config": "w5_k6",
+      "wav_best_nMAE_pct_mean": 1.3385865013540483,
+      "wav_S1_nMAE_pct_mean": 1.3385865013540483,
+      "wav_S2_nMAE_pct_mean": 1.3770168590288228,
+      "wav_cover_min": 0.8333333333333334,
+      "suspect_mean": 90590.0,
+      "repaired_mean": 253735.0,
+      "gap2_cover_mean": 0.9939453125
+    }
+  ],
+  "chosen": {
+    "name": "w11_k8",
+    "window": 11,
+    "kappa": 8.0,
+    "span": 2
+  },
+  "frozen_config_sha256": "a721ccea3a5717f7c3db686d55b0882865de237d3faa6b226b4417ae0bfe3bbf",
+  "artifacts": [
+    "dev_comparison.csv",
+    "holdout_index.json",
+    "injection_index.json",
+    "q1_config_frozen.json",
+    "q1_config_frozen.sha256",
+    "step3_local_examples.png"
+  ]
+}

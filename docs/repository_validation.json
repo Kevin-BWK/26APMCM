@@ -1,0 +1,132 @@
+{
+  "date": "2026-11-27",
+  "scope": "repository copy; same machine and recorded installed dependencies; raw input data read-only",
+  "raw_inputs_committed": false,
+  "fresh_environment_installation": "attempted but did not complete; not validated",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pyxlsb": "1.0.10"
+  },
+  "synthetic_checks": {
+    "rules": true,
+    "batch": true,
+    "surface_checks": 16,
+    "surface_pass": true,
+    "blocking_regressions_passed": 4
+  },
+  "full_pipeline": {
+    "runs": 2,
+    "input_audit_passed": true,
+    "comparison_checks": 15,
+    "comparison_passed": true,
+    "confirmation_metrics_match_archived_run13": true,
+    "historical_documents_and_signatures_unchanged": true
+  },
+  "comparison": {
+    "checks": [
+      {
+        "case": "inputs_unchanged",
+        "pass": true,
+        "detail": "before/after 输入 SHA-256 全等"
+      },
+      {
+        "case": "code_unchanged",
+        "pass": true,
+        "detail": "运行前后代码哈希一致"
+      },
+      {
+        "case": "frozen_config_hash",
+        "pass": true,
+        "value": "813bf58f67881097"
+      },
+      {
+        "case": "index_holdout_index.json",
+        "pass": true
+      },
+      {
+        "case": "index_injection_index.json",
+        "pass": true
+      },
+      {
+        "case": "dev_comparison",
+        "same_rows": true,
+        "rows": 20,
+        "mismatch_cells": 0,
+        "examples": []
+      },
+      {
+        "case": "confirm_metrics",
+        "same_rows": true,
+        "rows": 18,
+        "mismatch_cells": 0,
+        "examples": []
+      },
+      {
+        "case": "heat_summary",
+        "same_rows": true,
+        "rows": 10,
+        "mismatch_cells": 0,
+        "examples": []
+      },
+      {
+        "case": "quality_audit_bytes",
+        "pass": true,
+        "rows": 82064
+      },
+      {
+        "case": "models_bitwise",
+        "pass": true
+      },
+      {
+        "case": "figure_plot_inputs",
+        "pass": true,
+        "note": "显示网格、NaN 占比、已绘面片数一致；PNG 字节不要求一致"
+      },
+      {
+        "case": "figure_topology",
+        "pass": true,
+        "note": "跨洞面片=0、饱和被连面=0、逐炉已绘面片/NaN 一致"
+      },
+      {
+        "case": "summary_step3_summary.json",
+        "pass": true
+      },
+      {
+        "case": "summary_step4_summary.json",
+        "pass": true
+      },
+      {
+        "case": "summary_step5_summary.json",
+        "pass": true
+      }
+    ],
+    "all_pass": true
+  },
+  "source_sha256": {
+    "code/q1_blocking_regression.py": "cc8dc219061695c10e7c067e374f191c251fedbf66f2d6229aad2a4f3fc86e54",
+    "code/q1_io.py": "0f05c5648887cc0800e637621fc3cac18aab5e3cf096c29e84fdb82254907ae6",
+    "code/q1_rules.py": "82aa4fd002fa6b93890b861ba026f046d11c69bf352a357061d1b68b9b5d6652",
+    "code/q1_step0_freeze.py": "3f1bd9159a1dd6e710c8776774adbf28f0b7c74963842346aa5329f3c08013d7",
+    "code/q1_step1_boundary.py": "5302c752997a158274147d31c1de253d6438a5f5dc09e63b89023a7d2804fa32",
+    "code/q1_step1b_boundary_batch.py": "26ddf75a1da0ad1a2e25af616a9c0f906d488dceb4b1e06d26391a752fe194d0",
+    "code/q1_step2_checks.py": "e3ca067d806ab6bda991610b8bb24ea5489699b858af8f8ae35ee453c5b5d43d",
+    "code/q1_step3_dev.py": "c42f16ba6afa07db43accdca872cdcc046b0a5fcdbe37084be4bc5b31ed9a6af",
+    "code/q1_step3b_inject_calib.py": "ac7d77b98d42ffc8b0d4e4a0e0a09e70a280dca09e997668023ff79c56935bfd",
+    "code/q1_step3c_checks.py": "59df7dab7a80a598b1e967a1d3451eabb4520ce32ac4ff4fb7fd1a6b4a70795f",
+    "code/q1_step3d_peak_match.py": "411d43d3bfb49f3b2dc3715dad0c78969316f30adc6760a1f95edc9894f9a090",
+    "code/q1_step4_confirmation.py": "c331027e16be96c0dfa578abfc9f8134cb3c120191679b22de43cfa4b64e9a9a",
+    "code/q1_step5_check_figures.py": "e75b4bbc6b81d80b128d46291ebed205e515d7cdf83e38ebeb8b76710d53fb6a",
+    "code/q1_step5_deliver.py": "559b6501f9099db003a6bb6fec9fc8a197fc54db14c0e01898e1e28b0be81d09",
+    "code/q1_step6_compare.py": "199aad9a444c1bf4e88eb6f199ccba671bf3cb5ed187c1d1f3ba9aa131553ffd",
+    "code/q1_step6_hash_inputs.py": "3924fd184ae08f80e1297d383fed124785ea3caac261b119fffbb94b20504259",
+    "code/q1_surface.py": "04f556818f11d846e60fe8691e9e650035d9980c50b4314dec7661bab44226fa",
+    "scripts/run_q1.py": "f4695419ad6735d54c708090c602bb08a43e179fe78eea076a533e767f8d1534"
+  },
+  "limitations": [
+    "Same machine and existing library installations only; no cross-machine claim.",
+    "Frozen scientific settings retained; local absolute runtime paths adapted.",
+    "Historical signature records remain unchanged; publication is not a new human sign-off."
+  ]
+}

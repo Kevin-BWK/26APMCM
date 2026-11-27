@@ -1,0 +1,80 @@
+{
+  "checks": [
+    {
+      "case": "inputs_unchanged",
+      "pass": true,
+      "detail": "before/after 输入 SHA-256 全等"
+    },
+    {
+      "case": "code_unchanged",
+      "pass": true,
+      "detail": "运行前后代码哈希一致"
+    },
+    {
+      "case": "frozen_config_hash",
+      "pass": true,
+      "value": "a721ccea3a5717f7"
+    },
+    {
+      "case": "index_holdout_index.json",
+      "pass": true
+    },
+    {
+      "case": "index_injection_index.json",
+      "pass": true
+    },
+    {
+      "case": "dev_comparison",
+      "same_rows": true,
+      "rows": 20,
+      "mismatch_cells": 0,
+      "examples": []
+    },
+    {
+      "case": "confirm_metrics",
+      "same_rows": true,
+      "rows": 18,
+      "mismatch_cells": 0,
+      "examples": []
+    },
+    {
+      "case": "heat_summary",
+      "same_rows": true,
+      "rows": 10,
+      "mismatch_cells": 0,
+      "examples": []
+    },
+    {
+      "case": "quality_audit_bytes",
+      "pass": true,
+      "rows": 82064
+    },
+    {
+      "case": "models_bitwise",
+      "pass": true
+    },
+    {
+      "case": "figure_plot_inputs",
+      "pass": true,
+      "note": "显示网格、NaN 占比、已绘面片数一致；PNG 字节不要求一致"
+    },
+    {
+      "case": "figure_topology",
+      "pass": true,
+      "note": "跨洞面片=0、饱和被连面=0、逐炉已绘面片/NaN 一致"
+    },
+    {
+      "case": "summary_step3_summary.json",
+      "pass": true
+    },
+    {
+      "case": "summary_step4_summary.json",
+      "pass": true
+    },
+    {
+      "case": "summary_step5_summary.json",
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

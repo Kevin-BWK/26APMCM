@@ -1,0 +1,235 @@
+{
+  "config_version": "q1-step1-2026-11-27",
+  "purpose": "问题一（Q1）规则与参数唯一来源；后续步骤只读本文件，不在代码里散落阈值",
+  "frozen": {
+    "date": "2026-11-27",
+    "state": "step3_frozen_dev",
+    "chosen_config": {
+      "name": "w11_k8",
+      "window": 11,
+      "kappa": 8.0,
+      "span": 2
+    },
+    "selection_basis": "硬约束→波长留出归一MAE在最优5%%相对范围内视为并列→取疑似标记数最少者；不以替换更多或误差微小差异判优",
+    "holdout": {
+      "frames": {
+        "count": 40,
+        "min_gap": 3
+      },
+      "wavelength": {
+        "frames": 60,
+        "node_gap": 5,
+        "edge_margin": 4
+      },
+      "isolated": {
+        "count": 100,
+        "min_time_gap": 3
+      },
+      "gap2": {
+        "pairs": 20,
+        "min_gap_frames": 5,
+        "wav_stride": 8
+      },
+      "inject": {
+        "count": 200,
+        "amplitude_rel": [
+          0.5,
+          1.5
+        ],
+        "sign": "both"
+      }
+    },
+    "configs_compared": [
+      {
+        "name": "base_w11_k6_span2",
+        "window": 11,
+        "kappa": 6.0,
+        "span": 2
+      },
+      {
+        "name": "w11_k4",
+        "window": 11,
+        "kappa": 4.0,
+        "span": 2
+      },
+      {
+        "name": "w11_k8",
+        "window": 11,
+        "kappa": 8.0,
+        "span": 2
+      },
+      {
+        "name": "w5_k6",
+        "window": 5,
+        "kappa": 6.0,
+        "span": 2
+      },
+      {
+        "name": "w11_span1",
+        "window": 11,
+        "kappa": 6.0,
+        "span": 1
+      }
+    ],
+    "seeds": [
+      20261126,
+      20261127,
+      20261128
+    ]
+  },
+  "data": {
+    "input_dir": "../2026 APMCM Problems/2026 APMCM Problem B/Data",
+    "dt_seconds": 0.5,
+    "n_spectral_columns": 2047,
+    "saturation_value": 65535,
+    "saturation_status": "saturated_assumed",
+    "grids": {
+      "A": {
+        "attachments": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "wav_first": 340.535,
+        "wav_last": 1027.963
+      },
+      "B": {
+        "attachments": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "wav_first": 339.39,
+        "wav_last": 1023.303
+      }
+    },
+    "read_policy": "显式十个文件名，不递归、不读 _原始版本备份、不读 Data.7z"
+  },
+  "status": {
+    "codes": [
+      "valid",
+      "saturated",
+      "suspect",
+      "confirmed_bad",
+      "repaired",
+      "unrecoverable",
+      "artificial_holdout"
+    ],
+    "rules": {
+      "saturated": "原始值恰为 65535；保留原值，replacement 留空；不可作为支撑、不可跨越、不参与拟合损失",
+      "suspect": "检测器标记但未满足升级条件；不作为支撑，不自动删除，保留原值",
+      "confirmed_bad": "满足升级规则，允许在可靠两侧支撑下修复",
+      "repaired": "由两侧原始有效观测线性填充；保留原掩码、支撑索引与所用配置",
+      "unrecoverable": "无合法支撑或超出允许跨度；不输出数值，不做外推",
+      "artificial_holdout": "实验用人工遮挡；不进入检测、尺度估计、修复与拟合支撑"
+    }
+  },
+  "detection": {
+    "transform": "log1p",
+    "window_frames": 11,
+    "window_frames_sensitivity": [
+      5,
+      11
+    ],
+    "kappa": 8.0,
+    "kappa_sensitivity": [
+      4.0,
+      8.0
+    ],
+    "min_valid_neighbors": 4,
+    "min_valid_neighbors_note": "窗宽5排除中心后最多4个邻点，故起步要求两侧各至少2个有效邻点；不足则记不可判（suspect 之外单列 no_judgement）",
+    "mad_scale_factor": 1.4826,
+    "s_min": 1e-06,
+    "s_min_basis": "下限仅防阈值退化；实测窗5的逐点MAD中位0.0886、标记率5.16%，窗11的MAD中位0.1307、标记率0.60%（与前期独立口径0.56%一致），故起步窗宽取11；s_min 仍取 1e-6，实际尺度由邻域 MAD 决定",
+    "neighbor_policy": "统计窗口排除中心点、饱和点与已确认坏点；不跨饱和区扩窗"
+  },
+  "promotion": {
+    "max_run_frames": 2,
+    "require_flank_valid": true,
+    "note": "疑似点沿时间方向成段；仅当段长≤2且两侧邻帧均有效（非饱和、非疑似、非确认坏）时升级为 confirmed_bad；否则保留 suspect",
+    "peak_protection": "若疑似点所在波长在该帧为局部极大，且相邻帧同波长无同类偏离，仍按段长规则处理；不因“像峰”自动判定为真"
+  },
+  "repair": {
+    "direction": "time",
+    "method": "linear_between_flanks",
+    "max_span_frames": 2,
+    "span_sensitivity": [
+      1,
+      2
+    ],
+    "no_cascade": true,
+    "note": "只用原始保留的有效观测作支撑，不使用本轮填值；不跨饱和点；缺失端点（首/末帧）不修复",
+    "wavelength_max_gap_nodes": 1,
+    "wavelength_gap_basis": "方案规定波长方向最多跨 1 个结点缺口；实现须用缺口计数 (right-left-1) <= 1 判定，而不是分别限制左右距离"
+  },
+  "artificial_holdout": {
+    "max_wavelength_nodes": 1,
+    "max_time_frames": 2,
+    "record_actual_gap_nm": true,
+    "note": "人工缺口宽度是验证设计参数，不扩大真实坏点的修复范围"
+  },
+  "peak_match": {
+    "status": "disabled_by_calibration",
+    "reason": "开发炉标定（40 峰）：隐藏峰顶后峰位漂移中位 0.33 nm、p90 1.60 nm、最大 1.92 nm；局部采样间隔中位 0.328 nm；到最近邻峰距离中位 1.32 nm、最小 0.63 nm。漂移与峰间距同量级，按容差匹配不可辨识：无任何系数满足'匹配率≥95% 且歧义率=0'（最高匹配率 0.65，歧义率最高 0.70）。",
+    "decision": "A：不做容差匹配；改报峰位偏差分布、峰位保持率（≤1/≤2 个采样间隔）、固定区间峰面积（有符号+绝对相对误差）",
+    "replacement_metrics": [
+      "peak_position_bias_nm（相对固定参考峰）",
+      "peak_retention_rate（偏差 ≤1 与 ≤2 个局部采样间隔）",
+      "peak_area_signed_rel 与 peak_area_abs_rel（同一固定参考区间积分）"
+    ],
+    "calibration_evidence": "results/q1/run3c_dev_20261127_150152/step3d_peak_match_calibration.json",
+    "keep_rate_1_spacing": 0.425,
+    "keep_rate_2_spacing": 0.7,
+    "separable_fraction": 0.75,
+    "legacy_presets_unused": {
+      "spacing_factor": 2.0,
+      "neighbor_frac": 0.5
+    },
+    "peak_definition": "有效段内局部极大（严格大于左右相邻结点，窗口内非饱和）",
+    "integration": "固定参考区间（谷到谷，由参考峰确定并记录）；实际非等距波长梯形积分"
+  },
+  "overshoot": {
+    "rule": "有效支撑内数值必须落在局部支撑范围内的数学约束，允许预设数值容限",
+    "tol_abs": 1e-08,
+    "tol_rel": 1e-10,
+    "note": "S1 双线性为四角凸组合，天然落在角点范围内；S2 逐帧 PCHIP 仍需检查。判定式：min_corner - tol <= S <= max_corner + tol，tol = tol_abs + tol_rel*max(|a|,|b|)"
+  },
+  "error_metric": {
+    "mae": "逐炉、逐留出类型计算，再十炉等权平均",
+    "rmse": "同 MAE",
+    "normalization": "各炉留出真值均值归一，再十炉等权、乘100%",
+    "coverage_denominator": "固定测试目标点总数（含不可恢复点）",
+    "note": "MAPE 不作主判据；峰面积真值为0或过小时改报绝对差或不可评价"
+  },
+  "split": {
+    "development": [
+      1,
+      2,
+      5,
+      6
+    ],
+    "confirmation": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seeds": [
+      20261126,
+      20261127,
+      20261128
+    ],
+    "note": "划分仅用于 Q1，不改变 Q3 留出安排；确认前冻结全部规则"
+  },
+  "engineering_tolerance": {
+    "abs": 1e-08,
+    "rel": 1e-10,
+    "note": "按 |a-b| <= abs + rel*max(|a|,|b|) 判定；离散掩码/状态要求完全一致"
+  }
+}

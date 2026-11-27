@@ -1,0 +1,34 @@
+{
+  "tag": "after",
+  "time": "2026-11-27T17:20:50+08:00",
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "env": {
+    "PYTHONPATH": "E:\\26亚太\\B题工作\\deps;E:\\26亚太\\_work\\audit_deps",
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null
+  },
+  "inputs": {
+    "Attachment 1. Heat No. 6B03205.xlsb": "8c73aaefadb9c8d8c3f83b193d9b4583dcfdfb239446c69b7eacd4120820783c",
+    "Attachment 2. Heat No. 6B03206.xlsb": "6a0558bcf4d02316e805fd566d441a21ff14f8c151d09dffc5a786608cf84c46",
+    "Attachment 3. Heat No. 6B03270.xlsb": "f8e48e3dfa90b6b4031746781913e85cfe07c7ad5c69c049f027163a141b9a54",
+    "Attachment 4. Heat No. 6B03271.xlsb": "ecf62c1c46a0ef94a6151d86f66e7c44b2a6005337c7d84735debcffed7a619a",
+    "Attachment 5. Heat No. 6C02057.xlsb": "f8b4e18a408a61bf1fed4303f9554ae1d4aec0a643da076cc1ddffe89a1a5d59",
+    "Attachment 6. Heat No. 6C02058.xlsb": "06da7f31ab390489a3efecd0b9047c4851ebfee12a09e86a284ba59fb178940e",
+    "Attachment 7. Heat No. 6C02059.xlsb": "c86b2a668c62e3089249e4e1b9ffd284351919c2a244c11ef86ed89ed5febba5",
+    "Attachment 8. Heat No. 6C02060.xlsb": "f135704ec92aa9418ae3d8c03b7c31ef4af27976b35fabf8430c5a8cdbfd0072",
+    "Attachment 9. Heat No. 6C02107.xlsb": "30e817ac542c4ca852730c9c39ea72eea39199c7750acdb24fd5d8e9305cfb56",
+    "Attachment 10. Heat No. 6C02108.xlsb": "06d915ba1c186da76b60a110bddf51b9a52944f623ad9e55eef02bc40cd4d90e"
+  },
+  "code": {
+    "q1_config.json": "a7ff5f955d4f9b20d661dd9e47288c81e05646b862455036ee581c6719d2a881",
+    "q1_rules.py": "82aa4fd002fa6b93890b861ba026f046d11c69bf352a357061d1b68b9b5d6652",
+    "q1_io.py": "b030b4fef462543cae48e7d97487a9f562ed870fcadeb65219f29f60a382c583",
+    "q1_surface.py": "04f556818f11d846e60fe8691e9e650035d9980c50b4314dec7661bab44226fa",
+    "q1_step3_dev.py": "c42f16ba6afa07db43accdca872cdcc046b0a5fcdbe37084be4bc5b31ed9a6af",
+    "q1_step3c_checks.py": "59df7dab7a80a598b1e967a1d3451eabb4520ce32ac4ff4fb7fd1a6b4a70795f",
+    "q1_step4_confirmation.py": "c2c41e2dba7ab8013688dc03f4be0cd62efe87e2cdaf691914054916eeec5558",
+    "q1_step5_deliver.py": "559b6501f9099db003a6bb6fec9fc8a197fc54db14c0e01898e1e28b0be81d09"
+  }
+}

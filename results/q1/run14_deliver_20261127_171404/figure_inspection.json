@@ -1,0 +1,143 @@
+{
+  "generated": "2026-11-27T17:17:13+08:00",
+  "figures_dir": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures",
+  "checks": [
+    {
+      "heat": 1,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.019923076923076922,
+      "quads_total": 25641,
+      "quads_drawn": 25458,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat01_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat01_S1_model.npz"
+    },
+    {
+      "heat": 2,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.005076923076923077,
+      "quads_total": 25641,
+      "quads_drawn": 25602,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat02_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat02_S1_model.npz"
+    },
+    {
+      "heat": 3,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.012923076923076923,
+      "quads_total": 25641,
+      "quads_drawn": 25527,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat03_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat03_S1_model.npz"
+    },
+    {
+      "heat": 4,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.005384615384615384,
+      "quads_total": 25641,
+      "quads_drawn": 25602,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat04_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat04_S1_model.npz"
+    },
+    {
+      "heat": 5,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.06769230769230769,
+      "quads_total": 25641,
+      "quads_drawn": 24722,
+      "query_ok_fraction": 0.9925,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat05_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat05_S1_model.npz"
+    },
+    {
+      "heat": 6,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.05269230769230769,
+      "quads_total": 25641,
+      "quads_drawn": 24907,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat06_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat06_S1_model.npz"
+    },
+    {
+      "heat": 7,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.011423076923076923,
+      "quads_total": 25641,
+      "quads_drawn": 25547,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat07_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat07_S1_model.npz"
+    },
+    {
+      "heat": 8,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.009346153846153846,
+      "quads_total": 25641,
+      "quads_drawn": 25537,
+      "query_ok_fraction": 1.0,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat08_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat08_S1_model.npz"
+    },
+    {
+      "heat": 9,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.03257692307692308,
+      "quads_total": 25641,
+      "quads_drawn": 25250,
+      "query_ok_fraction": 0.995,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat09_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat09_S1_model.npz"
+    },
+    {
+      "heat": 10,
+      "grid": [
+        100,
+        260
+      ],
+      "nan_frac": 0.030615384615384614,
+      "quads_total": 25641,
+      "quads_drawn": 25296,
+      "query_ok_fraction": 0.9975,
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\figures\\heat10_S1_surface.png",
+      "model": "E:\\26亚太\\B题正式工作\\results\\q1\\run14_deliver_20261127_171404\\heat10_S1_model.npz"
+    }
+  ],
+  "criteria": [
+    "原生坐标范围",
+    "单位与标注",
+    "饱和/缺口留空未连面",
+    "显示降采样未掩盖孔洞",
+    "图与模型有效域一致"
+  ]
+}

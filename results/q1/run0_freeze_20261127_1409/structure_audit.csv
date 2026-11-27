@@ -1,0 +1,11 @@
+﻿attachment,file,sheet,rows,expected_rows,rows_match,cols,n_wav,wav_first,wav_last,wav_strict_increasing,grid,seq_ok,nonfinite,negative,sat_spectra,sat_gas,sat_seq,sat_all,expected_sat,sat_match,time_span_s,sha256
+1,Attachment 1. Heat No. 6B03205.xlsb,6B03205,1479,1479,True,2051,2047,340.535,1027.963,True,A,True,0,0,0,0,0,0,0,True,739.0,8c73aaefadb9c8d8c3f83b193d9b4583dcfdfb239446c69b7eacd4120820783c
+2,Attachment 2. Heat No. 6B03206.xlsb,6B03206,1311,1311,True,2051,2047,340.535,1027.963,True,A,True,0,0,13,0,0,13,13,True,655.0,6a0558bcf4d02316e805fd566d441a21ff14f8c151d09dffc5a786608cf84c46
+3,Attachment 3. Heat No. 6B03270.xlsb,6B03270,1413,1413,True,2051,2047,340.535,1027.963,True,A,True,0,0,0,0,0,0,0,True,706.0,f8e48e3dfa90b6b4031746781913e85cfe07c7ad5c69c049f027163a141b9a54
+4,Attachment 4. Heat No. 6B03271.xlsb,6B03271,1420,1420,True,2051,2047,340.535,1027.963,True,A,True,0,0,10,0,0,10,10,True,709.5,ecf62c1c46a0ef94a6151d86f66e7c44b2a6005337c7d84735debcffed7a619a
+5,Attachment 5. Heat No. 6C02057.xlsb,6C02057,775,775,True,2051,2047,339.39,1023.303,True,B,True,0,0,4168,0,0,4168,4168,True,387.0,f8b4e18a408a61bf1fed4303f9554ae1d4aec0a643da076cc1ddffe89a1a5d59
+6,Attachment 6. Heat No. 6C02058.xlsb,6C02058,1343,1343,True,2051,2047,339.39,1023.303,True,B,True,0,0,5805,0,0,5805,5805,True,671.0,06da7f31ab390489a3efecd0b9047c4851ebfee12a09e86a284ba59fb178940e
+7,Attachment 7. Heat No. 6C02059.xlsb,6C02059,1555,1555,True,2051,2047,339.39,1023.303,True,B,True,0,0,100,0,0,100,100,True,777.0,c86b2a668c62e3089249e4e1b9ffd284351919c2a244c11ef86ed89ed5febba5
+8,Attachment 8. Heat No. 6C02060.xlsb,6C02060,1373,1373,True,2051,2047,339.39,1023.303,True,B,True,0,0,326,0,0,326,326,True,686.0,f135704ec92aa9418ae3d8c03b7c31ef4af27976b35fabf8430c5a8cdbfd0072
+9,Attachment 9. Heat No. 6C02107.xlsb,6C02107,1459,1459,True,2051,2047,339.39,1023.303,True,B,True,0,0,2110,0,0,2110,2110,True,729.0,30e817ac542c4ca852730c9c39ea72eea39199c7750acdb24fd5d8e9305cfb56
+10,Attachment 10. Heat No. 6C02108.xlsb,6C02108,1461,1461,True,2051,2047,339.39,1023.303,True,B,True,0,0,2273,0,0,2273,2273,True,730.0,06d915ba1c186da76b60a110bddf51b9a52944f623ad9e55eef02bc40cd4d90e

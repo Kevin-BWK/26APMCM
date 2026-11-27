@@ -1,0 +1,103 @@
+{
+  "step": 4,
+  "frozen": "run14_dev_20261127_171404",
+  "config_sha256": "a721ccea3a5717f7c3db686d55b0882865de237d3faa6b226b4417ae0bfe3bbf",
+  "params": {
+    "kappa": 8.0,
+    "window": 11,
+    "span": 2
+  },
+  "seeds": [
+    20261126,
+    20261127,
+    20261128
+  ],
+  "heats": [
+    3,
+    4,
+    7,
+    8,
+    9,
+    10
+  ],
+  "started": "2026-11-27T17:15:12+08:00",
+  "ended": "2026-11-27T17:17:12+08:00",
+  "per_type": {
+    "frame": {
+      "nMAE_pct": 22.281076440484224,
+      "cover": 0.9468098958333333,
+      "n_total": 184320,
+      "n_sat": 0,
+      "n_eval": 174516,
+      "n_fail": 9804,
+      "n_overshoot": 0,
+      "n_negative": 0
+    },
+    "iso": {
+      "nMAE_pct": 21.978110426324115,
+      "cover": 0.9038888888888891,
+      "n_total": 1800,
+      "n_sat": 0,
+      "n_eval": 1627,
+      "n_fail": 173,
+      "n_overshoot": 0,
+      "n_negative": 0
+    },
+    "gap2": {
+      "nMAE_pct": 26.91959623021976,
+      "cover": 0.9429874497211242,
+      "n_total": 184312,
+      "n_sat": 8,
+      "n_eval": 173804,
+      "n_fail": 10508,
+      "n_overshoot": 0,
+      "n_negative": 0
+    },
+    "wav_S1": {
+      "nMAE_pct": 1.20910246343394,
+      "cover": 0.936111111111111,
+      "n_total": 1080,
+      "n_sat": 0,
+      "n_eval": 1011,
+      "n_fail": 69,
+      "n_overshoot": 0,
+      "n_negative": 0
+    },
+    "wav_S2": {
+      "nMAE_pct": 1.2213274009632464,
+      "cover": 0.936111111111111,
+      "n_total": 1080,
+      "n_sat": 0,
+      "n_eval": 1011,
+      "n_fail": 69,
+      "n_overshoot": 0,
+      "n_negative": 0
+    }
+  },
+  "wav_gap_max": 1,
+  "wav_gap_gt_limit": 0,
+  "isolation_checks": [
+    {
+      "heat": 3,
+      "seed": 20261126,
+      "masks_unchanged": true,
+      "repaired_mask_unchanged": true,
+      "repaired_values_unchanged": true,
+      "predictions_unchanged": true,
+      "wavelength_pred_unchanged": true,
+      "support_unchanged": true,
+      "pass": true,
+      "note": "隐藏真值改为任意值后，掩码/修复/预测/波长预测/支撑均不变"
+    }
+  ],
+  "peak_summary": {
+    "n": 60,
+    "n_evaluable": 60,
+    "n_unevaluable": 0,
+    "pos_bias_median_nm": 0.0,
+    "retention_rate": 1.0,
+    "area_signed_median": 0.0,
+    "area_abs_median": 0.0
+  },
+  "all_pass": true
+}

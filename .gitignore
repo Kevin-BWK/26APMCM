@@ -1,0 +1,23 @@
+# Local environments and caches
+.venv/
+venv/
+deps/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+# Organizer data stays local
+data/raw/
+*.xlsb
+*.xlsx
+*.7z
+*.tar
+# Generated full reruns; selected release evidence is tracked separately
+results/reproduced/
+results/repo_validation/
+results/q1/*/heat*_model.npz
+results/q1/*/quality_audit.csv
+results/q1/*/step4_targets.csv

@@ -1,0 +1,144 @@
+{
+  "step": 2,
+  "config": "E:\\26亚太\\B题正式工作\\code\\q1_config.json",
+  "config_version": "q1-step1-2026-11-27",
+  "started": "2026-11-27T14:28:09+08:00",
+  "ended": "2026-11-27T14:28:20+08:00",
+  "tolerance": {
+    "abs": 1e-08,
+    "rel": 1e-10,
+    "note": "按 |a-b| <= abs + rel*max(|a|,|b|) 判定；离散掩码/状态要求完全一致"
+  },
+  "checks": [
+    {
+      "case": "A:constant",
+      "max_abs_err": 1.7763568394002505e-15,
+      "pass": true
+    },
+    {
+      "case": "A:plane",
+      "max_abs_err": 4.547473508864641e-13,
+      "pass": true
+    },
+    {
+      "case": "A:bilinear",
+      "max_abs_err": 2.842170943040401e-14,
+      "pass": true
+    },
+    {
+      "case": "B:shared_edge_no_jump",
+      "max_abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "case": "C:S2_knots",
+      "max_abs_err": 7.105427357601002e-15,
+      "pass": true
+    },
+    {
+      "case": "D:S2_two_point_linear",
+      "value": 30.00000000000081,
+      "status": "ok",
+      "expected": 30.0,
+      "pass": true
+    },
+    {
+      "case": "E:S2_no_overshoot",
+      "min": 0.0,
+      "max": 6.000000000000001,
+      "range": [
+        0.0,
+        6.0
+      ],
+      "pass": true
+    },
+    {
+      "case": "F:S2_time_slab_consistency",
+      "max_abs_diff": 0.0,
+      "pass": true
+    },
+    {
+      "case": "I:hand_bilinear",
+      "hand": 27.5,
+      "impl": 27.5,
+      "status": "ok",
+      "pass": true
+    },
+    {
+      "case": "G:saturated_cell_S1",
+      "status": "no_valid_cell",
+      "value": null,
+      "pass": true
+    },
+    {
+      "case": "G:outside_time",
+      "status": "outside_domain",
+      "pass": true
+    },
+    {
+      "case": "G:outside_wav",
+      "status": "outside_domain",
+      "pass": true
+    },
+    {
+      "case": "G:isolated_node_value",
+      "value": 50.0,
+      "status": "ok",
+      "pass": true
+    },
+    {
+      "case": "G:isolated_node_offnode",
+      "status": "no_valid_cell",
+      "pass": true
+    },
+    {
+      "case": "G:isolated_node_no_area",
+      "area": false,
+      "pass": true
+    },
+    {
+      "case": "H:save_reload",
+      "mismatches": 0,
+      "pass": true,
+      "path": "E:\\26亚太\\B题正式工作\\results\\q1\\run2_surface_20261127_142809\\model_roundtrip.npz"
+    },
+    {
+      "case": "J:demo_save_reload",
+      "mismatches": 0,
+      "pass": true
+    }
+  ],
+  "all_pass": true,
+  "demo": {
+    "crop": {
+      "frames": [
+        300,
+        360
+      ],
+      "wav_idx": [
+        600,
+        800
+      ],
+      "shape": [
+        60,
+        200
+      ]
+    },
+    "counts": {
+      "suspects": 576,
+      "confirmed": 576,
+      "repaired": 576,
+      "saturated": 0,
+      "unrecoverable": 0
+    },
+    "s1_ok_fraction": 1.0,
+    "s2_ok_fraction": 1.0,
+    "reload_mismatches": 0,
+    "artifacts": {
+      "figure": "E:\\26亚太\\B题正式工作\\results\\q1\\run2_surface_20261127_142809\\step2_demo_surfaces.png",
+      "audit_sample": "E:\\26亚太\\B题正式工作\\results\\q1\\run2_surface_20261127_142809\\step2_audit_sample.csv",
+      "model_S1": "E:\\26亚太\\B题正式工作\\results\\q1\\run2_surface_20261127_142809\\step2_demo_model_S1.npz",
+      "grids": "E:\\26亚太\\B题正式工作\\results\\q1\\run2_surface_20261127_142809\\step2_demo_grids.npz"
+    }
+  }
+}

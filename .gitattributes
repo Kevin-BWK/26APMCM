@@ -1,0 +1,18 @@
+* text=auto
+*.py -text
+*.md text eol=lf
+*.json text eol=lf
+# Preserve recorded CSV and manifest hashes across checkouts.
+*.csv -text
+*.sha256 -text
+*.npz binary
+*.png binary
+
+# Preserve historical records and signatures exactly, including original line endings.
+docs/Q1*.md -text
+results/q1/** -text
+*.csv whitespace=cr-at-eol
+
+# Execution evidence hashes refer to these exact source/config bytes.
+code/** -text
+scripts/** -text

@@ -1,0 +1,110 @@
+{
+  "criteria": [
+    "四角有限的显示面片其覆盖原始矩形无不可用格",
+    "饱和格不落在已绘面片内",
+    "NaN 结点集合与未绘面片同源"
+  ],
+  "rows": [
+    {
+      "heat": 1,
+      "quads_total": 25641,
+      "quads_drawn": 25017,
+      "drawn_quads_spanning_hole": 0,
+      "sat_cells_in_drawn_quads": 0,
+      "nan_nodes": 518,
+      "nan_source_matches": true,
+      "pass": true
+    },
+    {
+      "heat": 2,
+      "quads_total": 25641,
+      "quads_drawn": 25442,
+      "drawn_quads_spanning_hole": 0,
+      "sat_cells_in_drawn_quads": 0,
+      "nan_nodes": 132,
+      "nan_source_matches": true,
+      "pass": true
+    },
+    {
+      "heat": 3,
+      "quads_total": 25641,
+      "quads_drawn": 25202,
+      "drawn_quads_spanning_hole": 0,
+      "sat_cells_in_drawn_quads": 0,
+      "nan_nodes": 336,
+      "nan_source_matches": true,
+      "pass": true
+    },
+    {
+      "heat": 4,
+      "quads_total": 25641,
+      "quads_drawn": 25434,
+      "drawn_quads_spanning_hole": 0,
+      "sat_cells_in_drawn_quads": 0,
+      "nan_nodes": 140,
+      "nan_source_matches": true,
+      "pass": true
+    },
+    {
+      "heat": 5,
+      "quads_total": 25641,
+      "quads_drawn": 23320,
+      "drawn_quads_spanning_hole": 0,
+      "sat_cells_in_drawn_quads": 0,
+      "nan_nodes": 1760,
+      "nan_source_matches": true,
+      "pass": true
+    },
+    {
+      "heat": 6,
+      "quads_total": 25641,
+      "quads_drawn": 23708,
+      "drawn_quads_spanning_hole": 0,
+      "sat_cells_in_drawn_quads": 0,
+      "nan_nodes": 1370,
+      "nan_source_matches": true,
+      "pass": true
+    },
+    {
+      "heat": 7,
+      "quads_total": 25641,
+      "quads_drawn": 25236,
+      "drawn_quads_spanning_hole": 0,
+      "sat_cells_in_drawn_quads": 0,
+      "nan_nodes": 297,
+      "nan_source_matches": true,
+      "pass": true
+    },
+    {
+      "heat": 8,
+      "quads_total": 25641,
+      "quads_drawn": 25286,
+      "drawn_quads_spanning_hole": 0,
+      "sat_cells_in_drawn_quads": 0,
+      "nan_nodes": 243,
+      "nan_source_matches": true,
+      "pass": true
+    },
+    {
+      "heat": 9,
+      "quads_total": 25641,
+      "quads_drawn": 24448,
+      "drawn_quads_spanning_hole": 0,
+      "sat_cells_in_drawn_quads": 0,
+      "nan_nodes": 847,
+      "nan_source_matches": true,
+      "pass": true
+    },
+    {
+      "heat": 10,
+      "quads_total": 25641,
+      "quads_drawn": 24425,
+      "drawn_quads_spanning_hole": 0,
+      "sat_cells_in_drawn_quads": 0,
+      "nan_nodes": 796,
+      "nan_source_matches": true,
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}
