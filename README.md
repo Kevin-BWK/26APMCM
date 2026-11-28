@@ -8,7 +8,7 @@
 
 目前已实现问题一的异常检测、分有效域连续重建、十炉三维光谱图及验证流程。主方案为 **S1 双线性插值**，S2 波长 PCHIP 加时间线性插值作为对照。问题二、问题三仍在研究，前期探索结果不视为正式解答。
 
-当前技术记录为**已修复待复核**：验收发现的问题已有修复、回归检查和同机同环境复跑证据；历史核查及署名原样保留。此 README 不代替团队签核，也不声称最终论文已完成。以 [Q1 交付说明](docs/Q1_交付说明.md) 和 [仓库发布说明](docs/REPOSITORY_RELEASE.md) 区分现行结果与历史记录。
+当前技术记录为**已修复待复核**：验收发现的问题已有修复、回归检查和同机同环境复跑证据；历史核查及署名原样保留。此 README 不代替团队签核，也不声称最终论文已完成。以 [Q1 交付说明](docs/交付说明/Q1_交付说明.md) 和 [仓库发布说明](docs/REPOSITORY_RELEASE.md) 区分现行结果与历史记录。
 
 ### 运行环境
 
@@ -86,7 +86,7 @@ results/q1/    精选的现行指标、冻结配置、索引与历史验证证�
 - [图—模型拓扑检查](results/q1/run13_deliver_20261127_170631/figure_model_consistency.json)
 - [Q1 回传包](results/q1/run13_deliver_20261127_170631/Q1_FEEDBACK.md)
 - [同机复跑比较](results/q1/step6_comparison.json)
-- [问题一建模文档](docs/Q1_建模文档.md)：模型、参数、推导与评价口径（与冻结配置一致）
+- [问题一建模文档](docs/建模文档/Q1_建模文档.md)：模型、参数、推导与评价口径（与冻结配置一致）
 
 完整模型、82,064 行审计和逐目标预测可由入口重新生成，不将多轮大文件重复提交。已跟踪与未跟踪产物及其哈希见 [产物清单](results/q1/artifact_manifest.json)。
 
@@ -102,7 +102,7 @@ results/q1/    精选的现行指标、冻结配置、索引与历史验证证�
 | 关系 | 五段 G/K：CO₂ G 7.35–23.23 m³/s、K 1.08–4.64；CO G 0.95–58.76、K 0.25–11.78 |
 | 时延 | **弱可辨识**：dev 合格窗 CO₂ 13/CO 12，确认炉 7/160 与 12/160；不拟合 τ(q)，只报常数基线（CO₂ 16.5 s、CO 8.25 s） |
 
-**结果查阅：** [建模文档](docs/Q2.md) · [交付说明](docs/Q2_交付说明.md) · [十炉汇总](results/q2/run6f_deliver_20261128_190345/heat_summary.csv) · [关系表](results/q2/run6f_deliver_20261128_190345/relations_ten.csv) · [时延表](results/q2/run6f_deliver_20261128_190345/delay_ten.csv) · [回传包](results/q2/run6f_deliver_20261128_190345/Q2_FEEDBACK.md) · [复跑比较](results/q2/q2_repro_compare.json)
+**结果查阅：** [建模文档](docs/建模文档/Q2_建模文档.md) · [交付说明](docs/交付说明/Q2_交付说明.md) · [十炉汇总](results/q2/run6f_deliver_20261128_190345/heat_summary.csv) · [关系表](results/q2/run6f_deliver_20261128_190345/relations_ten.csv) · [时延表](results/q2/run6f_deliver_20261128_190345/delay_ten.csv) · [回传包](results/q2/run6f_deliver_20261128_190345/Q2_FEEDBACK.md) · [复跑比较](results/q2/q2_repro_compare.json)
 
 ### 问题3
 
@@ -149,7 +149,7 @@ This repository contains the work for **Problem B of the 2026 Asia and Pacific M
 
 The current implementation covers **Question 1**: outlier detection, continuous reconstruction over valid domains, ten spectral surfaces, and validation. **S1 bilinear interpolation is the primary model**, with wavelength-wise PCHIP followed by linear interpolation in time as S2. Questions 2 and 3 remain under development; preliminary experiments are not presented as completed solutions.
 
-The delivery record remains **“fixed, pending review.”** Fixes, regression tests, and same-machine rerun evidence are included. Historical review records and signatures are preserved; this README does not replace team sign-off. See the [Q1 delivery note](docs/Q1_交付说明.md) and [repository release note](docs/REPOSITORY_RELEASE.md).
+The delivery record remains **“fixed, pending review.”** Fixes, regression tests, and same-machine rerun evidence are included. Historical review records and signatures are preserved; this README does not replace team sign-off. See the [Q1 delivery note](docs/交付说明/Q1_交付说明.md) and [repository release note](docs/REPOSITORY_RELEASE.md).
 
 ### Requirements
 
@@ -195,7 +195,7 @@ Normalization uses the mean truth value of all eligible nonsaturated targets for
 
 The ten-heat delivery records 63,964 repaired points, 14,805 saturated points, and 82,064 audit rows. Valid-domain area coverage is approximately 99.39%–99.996%. Peak evaluation uses a fixed reference integration interval, without asserting one-to-one peak matching. Detection metrics describe synthetic injections and un-injected marking proxies, not real fault-classification accuracy.
 
-**Outputs:** [configuration](results/q1/run13_dev_20261127_170631/q1_config_frozen.json), [confirmation metrics](results/q1/run13_conf_20261127_170631/step4_metrics.csv), [confirmation summary](results/q1/run13_conf_20261127_170631/step4_summary.json), [ten-heat summary](results/q1/run13_deliver_20261127_170631/heat_summary.csv), [example surface](results/q1/run13_deliver_20261127_170631/figures/heat01_S1_surface.png), [topology checks](results/q1/run13_deliver_20261127_170631/figure_model_consistency.json), [feedback](results/q1/run13_deliver_20261127_170631/Q1_FEEDBACK.md), and [rerun comparison](results/q1/step6_comparison.json). The full model specification is in the [Q1 modeling document](docs/Q1_建模文档.md).
+**Outputs:** [configuration](results/q1/run13_dev_20261127_170631/q1_config_frozen.json), [confirmation metrics](results/q1/run13_conf_20261127_170631/step4_metrics.csv), [confirmation summary](results/q1/run13_conf_20261127_170631/step4_summary.json), [ten-heat summary](results/q1/run13_deliver_20261127_170631/heat_summary.csv), [example surface](results/q1/run13_deliver_20261127_170631/figures/heat01_S1_surface.png), [topology checks](results/q1/run13_deliver_20261127_170631/figure_model_consistency.json), [feedback](results/q1/run13_deliver_20261127_170631/Q1_FEEDBACK.md), and [rerun comparison](results/q1/step6_comparison.json). The full model specification is in the [Q1 modeling document](docs/建模文档/Q1_建模文档.md).
 
 Full models, audit tables, and per-target predictions are regenerated rather than duplicated across Git history. The [artifact manifest](results/q1/artifact_manifest.json) records included and excluded files with hashes.
 
@@ -211,7 +211,7 @@ Full models, audit tables, and per-target predictions are regenerated rather tha
 | Relations | Five-segment G/K: CO₂ G 7.35–23.23 m³/s, K 1.08–4.64; CO G 0.95–58.76, K 0.25–11.78 |
 | Delay | **Weakly identifiable**: dev accepted windows CO₂ 13 / CO 12; confirmation 7/160 and 12/160. No τ(q) fit; only a constant baseline (CO₂ 16.5 s, CO 8.25 s) is reported |
 
-**Outputs:** [modeling document](docs/Q2.md) · [delivery note](docs/Q2_交付说明.md) · [ten-heat summary](results/q2/run6f_deliver_20261128_190345/heat_summary.csv) · [relations](results/q2/run6f_deliver_20261128_190345/relations_ten.csv) · [delay table](results/q2/run6f_deliver_20261128_190345/delay_ten.csv) · [feedback](results/q2/run6f_deliver_20261128_190345/Q2_FEEDBACK.md) · [rerun comparison](results/q2/q2_repro_compare.json)
+**Outputs:** [modeling document](docs/建模文档/Q2_建模文档.md) · [delivery note](docs/交付说明/Q2_交付说明.md) · [ten-heat summary](results/q2/run6f_deliver_20261128_190345/heat_summary.csv) · [relations](results/q2/run6f_deliver_20261128_190345/relations_ten.csv) · [delay table](results/q2/run6f_deliver_20261128_190345/delay_ten.csv) · [feedback](results/q2/run6f_deliver_20261128_190345/Q2_FEEDBACK.md) · [rerun comparison](results/q2/q2_repro_compare.json)
 
 ### Question 3
 
