@@ -115,4 +115,5 @@ python code/q2_step6_compare.py <baseline> <new_deliver>
 |---|---|
 | q2_repro_compare.json | 交付与复跑的逐项比对（表/模型/图/反馈） |
 | q2_doc_alignment.json | 建模文档与实现的 11 项对齐核查 |
+| stoich_check.csv | 化学计量核验：β=(0.5·CO+CO₂)/q 中位、炉内离散度、与 q 的相关、二次燃烧指标 R |
 | ../logs/q2_*.txt | 各步控制台日志（含失败版本） |
