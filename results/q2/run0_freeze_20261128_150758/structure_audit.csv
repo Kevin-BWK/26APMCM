@@ -1,0 +1,11 @@
+﻿heat,file,rows,cols,Y_monotone,Y_negative_steps,Y_plateau_steps,co2_zero_frac,co2_lead_zero,co2_longest_zero_run,co_zero_frac,co_lead_zero,co_longest_zero_run
+1,Attachment 1. Heat No. 6B03205.xlsb,1479,2051,True,0,779,0.0,0,0,0.06423258958755916,95,95
+2,Attachment 2. Heat No. 6B03206.xlsb,1311,2051,True,0,633,0.0,0,0,0.07017543859649122,92,92
+3,Attachment 3. Heat No. 6B03270.xlsb,1413,2051,True,0,725,0.05449398443029016,77,77,0.06723283793347487,95,95
+4,Attachment 4. Heat No. 6B03271.xlsb,1420,2051,True,0,714,0.03028169014084507,43,43,0.07112676056338028,101,101
+5,Attachment 5. Heat No. 6C02057.xlsb,775,2051,True,0,242,0.0,0,0,0.04129032258064516,32,32
+6,Attachment 6. Heat No. 6C02058.xlsb,1343,2051,True,0,661,0.0,0,0,0.07073715562174236,95,95
+7,Attachment 7. Heat No. 6C02059.xlsb,1555,2051,True,0,796,0.0,0,0,0.07138263665594856,111,111
+8,Attachment 8. Heat No. 6C02060.xlsb,1373,2051,True,0,689,0.018936635105608158,0,23,0.06117989803350328,0,60
+9,Attachment 9. Heat No. 6C02107.xlsb,1459,2051,True,0,755,0.0,0,0,0.0205620287868403,30,30
+10,Attachment 10. Heat No. 6C02108.xlsb,1461,2051,True,0,741,0.0,0,0,0.06707734428473648,98,98

@@ -1,0 +1,40 @@
+{
+  "a": "run6f_deliver_20261128_190345",
+  "b": "run6g_deliver_20261128_190518",
+  "checks": [
+    {
+      "case": "heat_summary.csv",
+      "same_rows": true,
+      "rows": 10,
+      "mismatch": 0,
+      "pass": true
+    },
+    {
+      "case": "relations_ten.csv",
+      "same_rows": true,
+      "rows": 100,
+      "mismatch": 0,
+      "pass": true
+    },
+    {
+      "case": "delay_ten.csv",
+      "same_rows": true,
+      "rows": 20,
+      "mismatch": 0,
+      "pass": true
+    },
+    {
+      "case": "models_allclose",
+      "pass": true
+    },
+    {
+      "case": "figures_byte_identical",
+      "pass": true
+    },
+    {
+      "case": "feedback_text",
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

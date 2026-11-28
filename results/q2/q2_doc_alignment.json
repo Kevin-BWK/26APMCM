@@ -1,0 +1,79 @@
+{
+  "doc": "E:\\26亚太\\B题正式工作\\docs\\Q2.md",
+  "reference": "E:\\26亚太\\B题正式工作\\results\\q2\\run5b_conf_20261128_190243\\step5_summary.json",
+  "checks": [
+    {
+      "check": "eta_100",
+      "expected": "η=100",
+      "found": "present",
+      "pass": true
+    },
+    {
+      "check": "two_pass",
+      "expected": "两遍检测",
+      "found": "present",
+      "pass": true
+    },
+    {
+      "check": "positive_bg",
+      "expected": "正值背景",
+      "found": "present",
+      "pass": true
+    },
+    {
+      "check": "constant_baseline",
+      "expected": "16.5/8.25",
+      "found": {
+        "co2": 16.5,
+        "co": 8.25
+      },
+      "pass": true
+    },
+    {
+      "check": "not_fitted",
+      "expected": "不拟合 τ(q)",
+      "found": "present",
+      "pass": true
+    },
+    {
+      "check": "unexecuted",
+      "expected": "未执行标注",
+      "found": "present",
+      "pass": true
+    },
+    {
+      "check": "oxygen_mae",
+      "expected": "1.622",
+      "found": 1.622,
+      "pass": true
+    },
+    {
+      "check": "gas_mae",
+      "expected": "0.042",
+      "found": 0.042,
+      "pass": true
+    },
+    {
+      "check": "gas_mae_co",
+      "expected": "0.101",
+      "found": 0.101,
+      "pass": true
+    },
+    {
+      "check": "conf_windows",
+      "expected": "7/160, 12/160",
+      "found": {
+        "co2": 7,
+        "co": 12
+      },
+      "pass": true
+    },
+    {
+      "check": "no_stale_route",
+      "expected": "无旧主路线",
+      "found": "ok",
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

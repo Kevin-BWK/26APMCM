@@ -1,0 +1,24 @@
+{
+  "config_version": "q2-step1-2026-11-28b",
+  "rule": {
+    "ge_40": "fit_tau_q",
+    "20_40": "fit_plus_constant_baseline",
+    "lt_20": "constant_baseline_only"
+  },
+  "accepted_by_gas": {
+    "co2": 13,
+    "co": 12
+  },
+  "decision": {
+    "co2": "constant_baseline_only",
+    "co": "constant_baseline_only"
+  },
+  "thresholds": {
+    "min_abs_r": 0.35,
+    "min_margin": 0.03,
+    "min_cv": 0.1,
+    "min_support_frac": 0.6,
+    "min_support_abs": 20
+  },
+  "note": "阈值不因结果下调；若选 constant_baseline_only，则只报弱可辨识与候选峰分布"
+}

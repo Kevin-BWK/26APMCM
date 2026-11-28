@@ -1,0 +1,151 @@
+{
+  "config_version": "q2-step1-2026-11-28b",
+  "data": {
+    "dt": 0.5,
+    "attachment1_sha256": "8c73aaefadb9c8d8c3f83b193d9b4583dcfdfb239446c69b7eacd4120820783c",
+    "input_dir_note": "工作区 ../2026 APMCM Problems/2026 APMCM Problem B/Data/"
+  },
+  "zero": {
+    "abs_scale": 0.2,
+    "rel_quantile": 0.95,
+    "rel_factor": 0.01,
+    "half_window": 4,
+    "note": "r_k=max(0.2, 0.01*Q0.95(正读数))；仅作上下文分类尺度，不是检测限"
+  },
+  "detection": {
+    "window_frames": 11,
+    "min_valid_neighbors": 4,
+    "kappa": 6.0,
+    "mad_scale": 1.4826,
+    "s_min": 0.01,
+    "center_zero_excluded": true,
+    "contiguous_neighbors": true,
+    "note": "只取中心所在连续可用段内邻点；中心零值不做尖峰筛查"
+  },
+  "promotion": {
+    "max_run_frames": 2,
+    "require_flank_valid": true
+  },
+  "repair": {
+    "max_span_frames": 2,
+    "no_cascade": true,
+    "note": "线性修复，仅用原始有效两侧支撑；不级联"
+  },
+  "delay": {
+    "window_s": 120.0,
+    "step_s": 20.0,
+    "max_shift_s": 40.0,
+    "zero_buffer_s": 5.0,
+    "min_abs_r": 0.35,
+    "min_margin": 0.03,
+    "min_cv": 0.1,
+    "min_support_frac": 0.6,
+    "min_support_abs": 20,
+    "window_sensitivity": [
+      60,
+      120,
+      180
+    ],
+    "note": "核心窗长与扫描范围；阈值待 dev 预研后冻结"
+  },
+  "oxygen": {
+    "delta": 1.345,
+    "eta": 100.0,
+    "s_U_floor": 0.001,
+    "s_q_floor": 0.001,
+    "closure_tol": 1e-05,
+    "nonneg_tol": 1e-08,
+    "end_jump_factor": 3.0,
+    "end_zero_run": 3,
+    "eta_sensitivity": [
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "eta_decision": {
+      "date": "2026-11-28",
+      "criterion": "TV(q) 降幅 >=50% 且残差 RMS 增幅 <=20%（逐 dev 炉）",
+      "result": {
+        "heat1": {
+          "tv_drop": 0.658,
+          "rms_up": 0.147,
+          "pass": true
+        },
+        "heat2": {
+          "tv_drop": 0.617,
+          "rms_up": 0.181,
+          "pass": true
+        },
+        "heat5": {
+          "tv_drop": 0.577,
+          "rms_up": 0.348,
+          "pass": false
+        },
+        "heat6": {
+          "tv_drop": 0.642,
+          "rms_up": 0.168,
+          "pass": true
+        }
+      },
+      "decision": "eta=100",
+      "exception": "附件5（775点/387s，q峰值25.6）RMS 增幅 34.8% 超 20%；该炉时长短、变化最快，按例外记录，不隐藏",
+      "note": "改冻依据仅来自开发炉；确认评价在此之后重跑"
+    }
+  },
+  "relations": {
+    "segments": 5,
+    "coverage_min": 0.6,
+    "coverage_sensitivity": [
+      0.8,
+      1.0
+    ],
+    "segments_sensitivity": [
+      4,
+      6
+    ],
+    "delta_b_s": 10.0,
+    "delta_b_sensitivity": [
+      5,
+      20
+    ]
+  },
+  "split": {
+    "development": [
+      1,
+      2,
+      5,
+      6
+    ],
+    "confirmation": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seeds": [
+      20261126,
+      20261127,
+      20261128
+    ]
+  },
+  "status": {
+    "codes": [
+      "observed",
+      "zero_uncertain",
+      "repaired_short",
+      "suspect_unresolved",
+      "technical_invalid"
+    ],
+    "detection": [
+      "judged",
+      "insufficient_context"
+    ]
+  },
+  "engineering_tolerance": {
+    "abs": 1e-08,
+    "rel": 1e-10
+  }
+}

@@ -1,0 +1,16 @@
+﻿heat,gas,start_s,end_s,length,class,r_k,median_left,median_right,action
+1,co,0.0,47.0,95,low_or_startup_compatible,0.5859,nan,0.03,kept_nominal
+2,co,0.0,45.5,92,low_or_startup_compatible,0.5056,nan,0.02,kept_nominal
+3,co2,0.0,38.0,77,low_or_startup_compatible,0.2303,nan,0.03,kept_nominal
+3,co,0.0,47.0,95,low_or_startup_compatible,0.6162,nan,0.025,kept_nominal
+4,co2,0.0,21.0,43,low_or_startup_compatible,0.2396,nan,0.04,kept_nominal
+4,co,0.0,50.0,101,low_or_startup_compatible,0.4679,nan,0.15,kept_nominal
+5,co,0.0,15.5,32,low_or_startup_compatible,0.4336,nan,0.215,kept_nominal
+6,co,0.0,47.0,95,low_or_startup_compatible,0.4844,nan,0.025,kept_nominal
+7,co,0.0,55.0,111,low_or_startup_compatible,0.4628,nan,0.02,kept_nominal
+8,co2,2.0,13.0,23,low_or_startup_compatible,0.2015,0.01,0.01,kept_nominal
+8,co2,19.0,20.0,3,low_or_startup_compatible,0.2015,0.01,0.01,kept_nominal
+8,co,2.0,31.5,60,low_or_startup_compatible,0.4641,0.01,0.005,kept_nominal
+8,co,33.0,44.5,24,low_or_startup_compatible,0.4641,0.005,0.01,kept_nominal
+9,co,0.0,14.5,30,low_or_startup_compatible,0.4961,nan,0.01,kept_nominal
+10,co,0.0,48.5,98,low_or_startup_compatible,0.4641,nan,0.01,kept_nominal

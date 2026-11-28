@@ -1,0 +1,155 @@
+{
+  "step": 4,
+  "config_version": "q2-step1-2026-11-28b",
+  "started": "2026-11-28T19:02:09+08:00",
+  "ended": "2026-11-28T19:02:39+08:00",
+  "relations_ok": true,
+  "delay_windows": 168,
+  "pilot": {
+    "1_co2": {
+      "n_windows": 27,
+      "n_scanned": 27,
+      "n_accepted": 0,
+      "accepted_frac": 0.0,
+      "tau_median": NaN,
+      "tau_min": NaN,
+      "tau_max": NaN,
+      "abs_r_median": NaN,
+      "corr_q_tau": NaN,
+      "q_mean_range": [
+        NaN,
+        NaN
+      ]
+    },
+    "1_co": {
+      "n_windows": 27,
+      "n_scanned": 16,
+      "n_accepted": 0,
+      "accepted_frac": 0.0,
+      "tau_median": NaN,
+      "tau_min": NaN,
+      "tau_max": NaN,
+      "abs_r_median": NaN,
+      "corr_q_tau": NaN,
+      "q_mean_range": [
+        NaN,
+        NaN
+      ]
+    },
+    "2_co2": {
+      "n_windows": 23,
+      "n_scanned": 23,
+      "n_accepted": 5,
+      "accepted_frac": 0.21739130434782608,
+      "tau_median": 17.0,
+      "tau_min": 16.0,
+      "tau_max": 18.5,
+      "abs_r_median": 0.6129818772550667,
+      "corr_q_tau": -0.4875915100424685,
+      "q_mean_range": [
+        5.516358383952111,
+        6.4968167936637515
+      ]
+    },
+    "2_co": {
+      "n_windows": 23,
+      "n_scanned": 22,
+      "n_accepted": 6,
+      "accepted_frac": 0.2727272727272727,
+      "tau_median": 8.25,
+      "tau_min": 4.5,
+      "tau_max": 20.0,
+      "abs_r_median": 0.7185902594444589,
+      "corr_q_tau": -0.4500099667071762,
+      "q_mean_range": [
+        5.332456477385634,
+        5.516358383952111
+      ]
+    },
+    "5_co2": {
+      "n_windows": 10,
+      "n_scanned": 10,
+      "n_accepted": 4,
+      "accepted_frac": 0.4,
+      "tau_median": 10.0,
+      "tau_min": 6.0,
+      "tau_max": 22.5,
+      "abs_r_median": 0.5898190887119761,
+      "corr_q_tau": NaN,
+      "q_mean_range": [
+        7.985017683354919,
+        11.1446598540698
+      ]
+    },
+    "5_co": {
+      "n_windows": 10,
+      "n_scanned": 10,
+      "n_accepted": 3,
+      "accepted_frac": 0.3,
+      "tau_median": 7.5,
+      "tau_min": 6.5,
+      "tau_max": 15.5,
+      "abs_r_median": 0.5957702559750481,
+      "corr_q_tau": NaN,
+      "q_mean_range": [
+        7.985017683354919,
+        11.1446598540698
+      ]
+    },
+    "6_co2": {
+      "n_windows": 24,
+      "n_scanned": 24,
+      "n_accepted": 4,
+      "accepted_frac": 0.16666666666666666,
+      "tau_median": 15.75,
+      "tau_min": 12.0,
+      "tau_max": 28.0,
+      "abs_r_median": 0.5422823168831505,
+      "corr_q_tau": NaN,
+      "q_mean_range": [
+        5.205485827866949,
+        5.406030813438088
+      ]
+    },
+    "6_co": {
+      "n_windows": 24,
+      "n_scanned": 23,
+      "n_accepted": 3,
+      "accepted_frac": 0.13043478260869565,
+      "tau_median": 9.5,
+      "tau_min": 3.5,
+      "tau_max": 30.0,
+      "abs_r_median": 0.4169989769813233,
+      "corr_q_tau": NaN,
+      "q_mean_range": [
+        5.310318784081249,
+        5.4334384603671815
+      ]
+    }
+  },
+  "prereg": {
+    "config_version": "q2-step1-2026-11-28b",
+    "rule": {
+      "ge_40": "fit_tau_q",
+      "20_40": "fit_plus_constant_baseline",
+      "lt_20": "constant_baseline_only"
+    },
+    "accepted_by_gas": {
+      "co2": 13,
+      "co": 12
+    },
+    "decision": {
+      "co2": "constant_baseline_only",
+      "co": "constant_baseline_only"
+    },
+    "thresholds": {
+      "min_abs_r": 0.35,
+      "min_margin": 0.03,
+      "min_cv": 0.1,
+      "min_support_frac": 0.6,
+      "min_support_abs": 20
+    },
+    "note": "阈值不因结果下调；若选 constant_baseline_only，则只报弱可辨识与候选峰分布"
+  },
+  "all_pass": true
+}

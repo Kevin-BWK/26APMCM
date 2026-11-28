@@ -1,0 +1,7 @@
+{
+  "command": "python code/q2_step0_freeze.py --output results/q2/run0_freeze_20261128_150758",
+  "cwd": "E:\\26亚太",
+  "output": "E:\\26亚太\\B题正式工作\\results\\q2\\run0_freeze_20261128_150758",
+  "solver_smoke_status": "optimal",
+  "time": "2026-11-28T15:09:18+08:00"
+}

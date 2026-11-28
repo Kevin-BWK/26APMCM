@@ -1,0 +1,136 @@
+{
+  "step": 1,
+  "config_version": "q2-step1-2026-11-28",
+  "started": "2026-11-28T16:45:39+08:00",
+  "ended": "2026-11-28T16:45:39+08:00",
+  "cases": [
+    {
+      "case": "C1",
+      "desc": "启动期低值零段",
+      "got": {
+        "start": 0,
+        "end": 94,
+        "length": 95,
+        "class": "low_or_startup_compatible",
+        "r_k": 0.2,
+        "median_left": NaN,
+        "median_right": 0.05,
+        "imm_left": NaN,
+        "imm_right": 0.05,
+        "missing_side": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C2",
+      "desc": "中段单点零",
+      "got": {
+        "start": 5,
+        "end": 5,
+        "length": 1,
+        "class": "drop_candidate",
+        "r_k": 0.2,
+        "median_left": 10.0,
+        "median_right": 10.0,
+        "imm_left": 10.0,
+        "imm_right": 10.0,
+        "missing_side": false
+      },
+      "pass": true
+    },
+    {
+      "case": "C3",
+      "desc": "中段长零段",
+      "got": {
+        "class": "drop_candidate",
+        "repaired": 0
+      },
+      "pass": true
+    },
+    {
+      "case": "C4",
+      "desc": "单点尖峰",
+      "got": {
+        "n_suspect": 1,
+        "n_confirmed": 1,
+        "n_repaired": 1,
+        "n_no_judge": 0,
+        "repaired_value": 10.0
+      },
+      "pass": true
+    },
+    {
+      "case": "C5",
+      "desc": "两帧尖峰",
+      "got": {
+        "n_suspect": 2,
+        "n_confirmed": 2,
+        "n_repaired": 2,
+        "n_no_judge": 0,
+        "repaired_value": 10.0
+      },
+      "pass": true
+    },
+    {
+      "case": "C6",
+      "desc": "三帧尖峰（两侧点复判为正常）",
+      "got": {
+        "n_suspect": 3,
+        "n_confirmed": 0,
+        "n_repaired": 0,
+        "n_no_judge": 0
+      },
+      "pass": true
+    },
+    {
+      "case": "C7",
+      "desc": "邻点不足",
+      "got": {
+        "no_judge": 3,
+        "suspect": 0
+      },
+      "pass": true
+    },
+    {
+      "case": "C8",
+      "desc": "常数列",
+      "got": {
+        "n_suspect": 0
+      },
+      "pass": true
+    },
+    {
+      "case": "C9",
+      "desc": "氧耗全平",
+      "got": {
+        "s_U": 0.001,
+        "triggered": true,
+        "tail_zero_run": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C10",
+      "desc": "末段大跳变",
+      "got": {
+        "triggered": true,
+        "big_jump": true,
+        "last_jump": 930.0,
+        "s_U": 10.0
+      },
+      "pass": true
+    },
+    {
+      "case": "C11",
+      "desc": "零段缓冲",
+      "got": {
+        "unavailable": [
+          10,
+          32
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

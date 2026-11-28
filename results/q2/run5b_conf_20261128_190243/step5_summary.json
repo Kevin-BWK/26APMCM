@@ -1,0 +1,50 @@
+{
+  "step": 5,
+  "config_version": "q2-step1-2026-11-28b",
+  "dev_run": "E:\\26亚太\\B题正式工作\\results\\q2\\run4b_dev_20261128_190208",
+  "started": "2026-11-28T19:02:44+08:00",
+  "ended": "2026-11-28T19:03:39+08:00",
+  "constant_baseline": {
+    "co2": 16.5,
+    "co": 8.25
+  },
+  "constant_baseline_counts": {
+    "co2": 13,
+    "co": 12
+  },
+  "oxygen": {
+    "MAE_mean": 1.6223456665344491,
+    "coverage": 1.0,
+    "max_closure": 7.275957614183426e-12
+  },
+  "gas": {
+    "co2": {
+      "MAE_mean": 0.04197546296296292,
+      "coverage": 1.0
+    },
+    "co": {
+      "MAE_mean": 0.10131342592592592,
+      "coverage": 1.0
+    }
+  },
+  "delay": {
+    "co2": {
+      "n_accepted_total": 7,
+      "n_windows_total": 160,
+      "tau_median_pooled": 19.666666666666668
+    },
+    "co": {
+      "n_accepted_total": 12,
+      "n_windows_total": 160,
+      "tau_median_pooled": 20.583333333333332
+    }
+  },
+  "isolation": [
+    {
+      "check": "oxygen_pipeline_unchanged",
+      "pass": true,
+      "note": "仅改隐藏真值，u/q 不变；评分可变"
+    }
+  ],
+  "all_pass": true
+}

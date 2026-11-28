@@ -92,7 +92,17 @@ results/q1/    精选的现行指标、冻结配置、索引与历史验证证�
 
 ### 问题2
 
-任务包括氧耗与烟气去异常及连续重建、氧枪流量、累积排放、氧耗与烟气关系，以及不同氧枪流量下的时延分析。**尚无正式交付结果。** 前期时延可辨识性不足，不将相关峰等同于已验证的物理输运时延。
+**已完成交付（2026-11-28）**：累计氧耗与烟气重建、六曲线、五段 G/K 关系、时延预研。
+
+| 项目 | 设定/结果 |
+|---|---|
+| 氧耗反演 | Huber + 平方差 + 积分约束，η=100；十炉闭合 ≤5.5e-12 m³ |
+| 烟气 | 两遍检测（交集）、零段三分类、短段 ≤2 帧修复；修复 58 处 |
+| 遮挡误差（确认炉） | 氧耗 MAE 1.622 m³；CO₂ 0.042、CO 0.101 m³/s；覆盖 100% |
+| 关系 | 五段 G/K：CO₂ G 7.35–23.23 m³/s、K 1.08–4.64；CO G 0.95–58.76、K 0.25–11.78 |
+| 时延 | **弱可辨识**：dev 合格窗 CO₂ 13/CO 12，确认炉 7/160 与 12/160；不拟合 τ(q)，只报常数基线（CO₂ 16.5 s、CO 8.25 s） |
+
+**结果查阅：** [建模文档](docs/Q2.md) · [交付说明](docs/Q2_交付说明.md) · [十炉汇总](results/q2/run6f_deliver_20261128_190345/heat_summary.csv) · [关系表](results/q2/run6f_deliver_20261128_190345/relations_ten.csv) · [时延表](results/q2/run6f_deliver_20261128_190345/delay_ten.csv) · [回传包](results/q2/run6f_deliver_20261128_190345/Q2_FEEDBACK.md) · [复跑比较](results/q2/q2_repro_compare.json)
 
 ### 问题3
 
@@ -191,7 +201,17 @@ Full models, audit tables, and per-target predictions are regenerated rather tha
 
 ### Question 2
 
-Oxygen/gas reconstruction, oxygen-lance flow, cumulative emissions, their relationships, and flow-dependent delay estimation are planned. **No formal Q2 delivery is claimed.** Preliminary lag correlations do not by themselves establish a physical transport delay.
+**Delivered (2026-11-28):** reconstruction of cumulative oxygen and flue gas, six curves, five-segment G/K relations, and a delay pre-study.
+
+| Item | Setting / result |
+|---|---|
+| Oxygen inversion | Huber + squared-difference smoothing + integral constraints, η=100; closure ≤5.5e-12 m³ |
+| Gas | Two-pass detection (intersection), zero-segment classes, short-gap repair (≤2 frames); 58 repairs |
+| Holdout (confirmation) | Oxygen MAE 1.622 m³; CO₂ 0.042, CO 0.101 m³/s; coverage 100% |
+| Relations | Five-segment G/K: CO₂ G 7.35–23.23 m³/s, K 1.08–4.64; CO G 0.95–58.76, K 0.25–11.78 |
+| Delay | **Weakly identifiable**: dev accepted windows CO₂ 13 / CO 12; confirmation 7/160 and 12/160. No τ(q) fit; only a constant baseline (CO₂ 16.5 s, CO 8.25 s) is reported |
+
+**Outputs:** [modeling document](docs/Q2.md) · [delivery note](docs/Q2_交付说明.md) · [ten-heat summary](results/q2/run6f_deliver_20261128_190345/heat_summary.csv) · [relations](results/q2/run6f_deliver_20261128_190345/relations_ten.csv) · [delay table](results/q2/run6f_deliver_20261128_190345/delay_ten.csv) · [feedback](results/q2/run6f_deliver_20261128_190345/Q2_FEEDBACK.md) · [rerun comparison](results/q2/q2_repro_compare.json)
 
 ### Question 3
 
