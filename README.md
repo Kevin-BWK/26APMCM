@@ -311,6 +311,7 @@ python scripts/run_q1.py --data "path/to/current/Data" --output results/reproduc
 - 仓库发布副本已执行完整Q1两次，15项一致性比较全部通过，确认指标与run13一致；见 [发布验证记录](docs/repository_validation.json)。验证使用既有依赖，全新环境安装和跨机器一致性未获验证。
 
 - 真实核验与署名保留在原文档；本文不改判历史验收。
+- 全题（Q1—Q3）自动复核确认：见 [复核确认](docs/验收与核查/全题复核确认_20261129.md)；这是自动复核，不是人工签核。
 
 - Q2 已交付（`run6f`，待复核）；Q3 首轮核心已实施（十折、两任务、U/G 消融），结果见 [回传包](results/q3/run1_core/Q3_FEEDBACK.md)；待团队确认是否改以 SUG 为主模型。最终论文和提交包尚未完成。
 
@@ -511,6 +512,8 @@ Omit `--repeat` for a single run. The output directory must be new or empty. The
 ### Status
 
 
+
+A full Q1–Q3 review confirmation (automated, not a human sign-off) is available at [review confirmation](docs/验收与核查/全题复核确认_20261129.md).
 
 Q1 is the implemented scope, with S1 primary and S2 as a comparator. The repository copy completed two full Q1 runs and passed all 15 consistency comparisons; confirmation metrics match run13. See the [release validation record](docs/repository_validation.json). Existing dependencies were used; fresh-install and cross-environment reproducibility remain unverified. Historical reviews and signatures remain unchanged. Q2/Q3, the final paper, and the submission package are not complete.
 
