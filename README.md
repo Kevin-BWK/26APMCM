@@ -293,6 +293,7 @@ python scripts/run_q1.py --data "path/to/current/Data" --output results/reproduc
 - Q2：十炉交付 `run6f`、复跑 `run6g` 一致；时延弱可辨识，采用常数基线；见 [交付说明](docs/交付说明/Q2_交付说明.md)。
 - Q3：主模型已确认改为 **SUG**，SU 降为诊断；十折、消融、8–30 s 扫描与逐点资产完成；见 [结果页](docs/交付说明/Q3_结果页.md)。
 - 全题自动复核确认见 [复核确认](docs/验收与核查/全题复核确认_20261129.md)（自动复核，非人工签核）。
+- AI 工具使用详情（2026 新规）：见 [AI 使用详情](docs/AI使用文档/AI_Tool_Usage_Details.md)，提交时导出为“AI工具使用详情”PDF。
 - 最终论文与提交包尚未完成。
 
 
