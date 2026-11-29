@@ -18,6 +18,7 @@
 | `run1_core/detail.json` | 每折每气体的训练/测试行数、前导边界 b、Q2 常数来源与窗数 |
 | `run1_core/summary.json` | 宏平均与最差炉 |
 | `run2_ablate/ablate.csv` | U（仅氧耗）与 G（仅已到达烟气）的逐炉结果 |
+| `run3_sweep/sweep.csv` | 8/12/16/30 s 跨度扫描（SUG 与 PB，逐炉） |
 | `cache/build_audit.json` | 每炉带有效率、完整帧比例、疑似比例、耗时 |
 | `cache/causal_checks.json` | 带积分解析、无效段缺失、未来扰动不变性 |
 
