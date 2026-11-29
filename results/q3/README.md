@@ -22,6 +22,9 @@
 | `run4_assets/heatNN_<gas>_<task>.npz` | 逐点资产：源/目标时刻、真值、SUG 分量与组合、锚点、前导边界、两域掩码 |
 | `run4_assets/manifest.json` | 40 个资产的状态、提前量、样本数 |
 | `asset_verification.json` | 用资产复算 160 组指标与 `metrics.csv` 的对账 |
+| `run5_combine/combine.csv` | 用资产重算 SUG_overall 与 γ=0/0.25/0.5/1 |
+| `run5_combine/weak_folds.json` | 技能 <0.15 的弱折 |
+| `run6_ablate2/ablate2.csv` | 同结构去光谱对照（SUG_noSpec） |
 | `cache/build_audit.json` | 每炉带有效率、完整帧比例、疑似比例、耗时 |
 | `cache/causal_checks.json` | 带积分解析、无效段缺失、未来扰动不变性 |
 
