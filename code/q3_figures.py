@@ -50,16 +50,18 @@ for ax, gas in zip(axes, ('co2', 'co')):
 fig.tight_layout(); fig.savefig(FIG / 'q3_per_heat.png', dpi=150); plt.close(fig)
 
 # 图2 消融
-fig, ax = plt.subplots(figsize=(6.4, 3.6))
-labels = ['U\n(oxygen only)', 'SU\n(+spectra)', 'G\n(gas only)', 'SUG\n(+spectra)', 'PB']
+fig, ax = plt.subplots(figsize=(7.2, 3.6))
+ab2 = list(csv.DictReader(open(Q3 / 'run6_ablate2/ablate2.csv', encoding='utf-8-sig')))
+labels = ['U\n(oxygen only)', 'SU\n(+spectra)', 'G\n(gas only)', 'noSpec\n(gas+O2)', 'SUG\n(+spectra)', 'PB']
 x = np.arange(len(labels)); w = 0.36
 for j, gas in enumerate(('co2', 'co')):
     u = np.mean([f(r['MAE']) for r in ab if r['gas'] == gas and r['model'] == 'U' and r['domain'] == 'cond'])
     g = np.mean([f(r['MAE']) for r in ab if r['gas'] == gas and r['model'] == 'G' and r['domain'] == 'cond'])
+    ns = np.mean([f(r['MAE']) for r in ab2 if r['gas'] == gas and r['domain'] == 'cond'])
     su = np.mean(list(per_heat(gas, 'SU_mix').values()))
     sg = np.mean(list(per_heat(gas, 'SUG_mix').values()))
     pb = np.mean(list(per_heat(gas, 'PB').values()))
-    vals = [u, su, g, sg, pb]
+    vals = [u, su, g, ns, sg, pb]
     ax.bar(x + (j - 0.5) * w, vals, w, label=('CO$_2$' if gas == 'co2' else 'CO'))
 ax.set_xticks(x); ax.set_xticklabels(labels, fontsize=8)
 ax.set_ylabel('macro MAE (m³/s)'); ax.set_title('Ablation at H=20 s (conditional domain)', fontsize=9)
