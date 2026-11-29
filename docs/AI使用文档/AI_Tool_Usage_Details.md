@@ -5,6 +5,8 @@
 **Team ID:** apmcm26301546  
 **Date prepared:** November 29, 2026
 
+> This disclosure follows the APMCM Artificial Intelligence Tool Usage Regulation published on November 4, 2026 (Saikr notice 50212). It requires the team to independently complete the core modeling, algorithm design and solving, and result analysis. The team must ensure the submitted work satisfies that requirement.
+
 ## 1. AI Tools Used
 
 | Tool | Model/version | Developer | Use period |
@@ -12,12 +14,14 @@
 | OpenAI ChatGPT/Codex | GPT-6.1-sol | OpenAI | November 27-29, 2026 |
 | WorkBuddy 5.9.2 | DeepSeek-V4.1-Flash-1017 | Tencent Technology (Shenzhen) Company Limited | November 27-29, 2026 |
 | DeepSeek Harness (DSH) | deepseek-flash (model route label recorded by the harness) | DeepSeek | November 27-29, 2026 |
+| CodeBuddy | DeepSeek-V4.1-Flash | Tencent Technology (Shenzhen) Company Limited | November 29, 2026 |
+
 
 DeepSeek Harness (DSH) was used by the code hand in the same project for implementation, backtests and consistency checks. DSH is an agent harness rather than a chat client: its session records the model route as `deepseek-flash` and exposes no separate build number. The team confirmed the WorkBuddy model as DeepSeek-V4.1-Flash-1017 on November 29, 2026; this confirmation is supplied by the team, not inferred from per-turn archive metadata. The OpenAI model label is recorded above; whether it applies to every historical session remains to be checked.
 
 No other AI tools are confirmed by the session records reviewed for this disclosure. Team members should add any tool they used outside these records.
 
-The three tools keep separate session archives (Codex, WorkBuddy and DSH), and all three were reviewed for this disclosure. No single archive yields a complete record of the team's AI use.
+The four tools keep separate session archives (Codex, WorkBuddy, DSH and CodeBuddy), and all four were reviewed for this disclosure. No single archive yields a complete record of the team's AI use.
 
 ## 2. Purpose and Application Stages
 
@@ -28,6 +32,8 @@ The team used the tools listed in Section 1 as research, modeling, coding, and d
 - **Coding and computational checks:** Created or reviewed local reference and audit scripts, checked interfaces and mathematical properties, and independently recomputed selected metrics from recorded prediction arrays. These activities were not the official code team's complete final backtest. Official implementation and final performance claims remain subject to the team's code and result records.
 - **Data and result verification:** Checked file hashes, input identity, units, masks, equations, table consistency, and selected numerical summaries. The assistant also identified limitations, stale assumptions, and cases where evidence did not support a proposed conclusion.
 - **Writing and editing:** Drafted and revised Chinese modeling documents and project records. The competition paper is required to be in English; this disclosure is written in English for the team's submission workflow.
+- **Visualization:** Generated English workflow-diagram candidates for the paper, including editable vector assets and PDF exports. The team had not yet selected a final candidate in the reviewed record.
+- **Paper compliance and drafting (CodeBuddy):** checked the LaTeX source clause by clause against the team's writing requirements (formulas, figures and tables, heading lengths, layout), proposed model assumptions without inserting them into the paper, and drafted a Chinese section for the Problem 3 model description; the team decided what was carried into the paper.
 - **Research and references:** Performed limited web searches for official contest information and technical references. Any external source used in the paper must be independently checked and cited by the team.
 - **Code implementation and verification (DSH):** the code hand used DSH to draft and revise the Q1–Q3 implementations, synthetic and boundary tests, reproduction and consistency scripts, and to run the ten-heat backtests; it was also used to audit documents against recorded outputs. Adopted outputs were reviewed and tested by the code hand, and every number reported in the paper comes from the recorded runs listed in Section 4.
 - **Independent review and explanation (WorkBuddy):** The same project directory was also worked in with WorkBuddy, used for (i) independent review of the Q2 and Q3 documents for internal consistency, consistency with Q1 and with the code, and for alternative or improved models and parameter settings; (ii) plain-language explanations of the adopted method for team members; and (iii) drafting and editing of this disclosure. Its outputs were drafts, reviews and checks; the team decided what was adopted.
@@ -114,6 +120,49 @@ Context: The team reviewed the drafted Q2 document line by line and sent numbere
 
 **Reply excerpt - Original wording (Chinese):**
 > 我会先核对两种 Huber 定义与代码实现，重点检查整体倍乘是否改变转折点、估计效率及平滑权重，再据此修改式(7)附近的说明。
+
+### Excerpts for CodeBuddy (added November 29, 2026)
+
+These excerpts come from the CodeBuddy session archive for the same project directory; the same convention applies (original Chinese wording, partial excerpts).
+
+**Checklist instead of eyeballing - conversation "LaTeX compliance", November 29, 2026 (CodeBuddy, DeepSeek-V4.1-Flash).**  
+Context: The team asked for a clause-by-clause check of the paper source against `正文行文要求.md`, rather than a read-through: formulas, figures and tables, heading lengths, and layout. The excerpts below come from a further assistant used in the same project directory; the tool is named in each title.
+
+**Prompt excerpt - Original wording (Chinese):**
+> 根据Solution\正文行文要求.md，检查一遍tex。
+
+**Reply excerpt - Original wording (Chinese):**
+> 已按 `正文行文要求.md` 通篇核查 `Solution/Article/main.tex`，并直接改掉了可机械修复的违规项。编译通过（`pdflatex` ×2，32 页），全篇仅剩模板摘要里 0.87pt 的 overfull。
+
+**Reply excerpt (later continuous passage from the same reply) - Original wording (Chinese):**
+> 拆分"一个编号塞多个公式"共 12 处……清理 19 处公式内多余标点……补齐 12 个"有 label 但正文没引用"的公式……保留两处"多式同号"并说明理由：`eq:q2_constraints`（约束系统）、`eq:q2_detrended`（同一算子作用于两路信号）。
+
+Note: the check was reported as counts taken from the source and the compile log (number of equations, referenced and unreferenced labels, overfull boxes) rather than as a general impression, and the two intentional exceptions were stated with reasons so that they would not read as omissions.
+
+**Assumptions must not contradict the results - conversation "Model hypothesis", November 29, 2026 (CodeBuddy, DeepSeek-V4.1-Flash).**  
+Context: The team asked for candidate model assumptions but explicitly asked that nothing be written into the paper yet; the first list was too technical, so a Chinese version was requested and produced.
+
+**Prompt excerpt - Original wording (Chinese):**
+> 还有什么模型假设可以写，你先帮我想一想，别写进去
+
+**Reply excerpt - Original wording (Chinese):**
+> E. 不建议写的（会和结论打架）：~~时延随流量单调递减~~ → 与 §5.2.5 的"不可辨识"直接矛盾；~~光谱提供独立于烟气历史的信息~~ → 与公平对照（+4.1%/+3.8%）矛盾；~~所有零值都是启动期/低流量~~ → §5.2.1 特意做了分类而不假设……补 **7 条**最划算：A1、A2、B1、C1、C3、C5、D1。
+
+**Reply excerpt (later passage, after the Chinese version was requested) - Original wording (Chinese):**
+> 先补 **7 条**：A1、A2、B1、C1、C3、C5、D1；想更稳再加 D2、D5（这两条几乎不占篇幅）。
+
+Note: of the seven candidates the team adopted A1, A2, C1 and D1 only, and the four assumptions that would have contradicted the reported negative results were excluded rather than softened.
+
+**Draft first, deliverable later - conversation "Q3 draft", November 29, 2026 (CodeBuddy, DeepSeek-V4.1-Flash).**  
+Context: Section 5.3 had not been written; the team asked for a Chinese draft that followed the existing writing rules and the layout of the Problem 1 text, and that was explicitly not to be placed in the tex file.
+
+**Prompt excerpt - Original wording (Chinese):**
+> 根据正文行文要求.md，仿照问题一正文的写法，注意合理划分分区，用中文写一份问题三的模型建立与解答部分的草稿，但先不要写进tex文件。
+
+**Reply excerpt - Original wording (Chinese):**
+> 已完成，草稿位于 Solution/Q3_模型建立与解答_中文稿.md，尚未改动 main.tex……
+
+Note: the draft's five sections were later carried into the paper as §5.3.1-5.3.5 without re-partitioning, and it also carried three appendices (label and number cross-reference, table and figure sources, open items), so that the transfer into LaTeX did not require re-deriving either the structure or the numbering.
 
 ### Excerpts for WorkBuddy
 
@@ -233,13 +282,14 @@ Read together, the 做法 entries and these instructions show where the decision
 - Do not add members' names, advisers' names, or the institution to anonymous submission materials.
 - Add any AI tools or uses by team members that are not represented in the reviewed session records.
 - Confirm the DSH model route label (`deepseek-flash`) if the organizer requires a precise model version; the harness exposes no separate build number in its session record.
+- Confirm the CodeBuddy model label (`DeepSeek-V4.1-Flash`) and use date if the organizer requires per-tool version detail.
 - Add inline disclosure markers at the relevant locations in the final paper and the required AI-tool reference entry. Do not cite this disclosure as a substitute for marking AI-generated or AI-assisted paper content.
 - Check whether the contest submission portal or the latest organizer instructions impose a specific filename, language, or upload slot beyond the published requirement for a separately named AI-use-details PDF.
-- Reconcile all three tools' uses with all three members' records before finalizing the in-text markers and AI-tool references. Generate the submission PDF only after the three members' records have been integrated and reviewed; this file remains a standalone Markdown draft.
+- Reconcile all four tools' uses with all three members' records before finalizing the in-text markers and AI-tool references. Generate the submission PDF only after the three members' records have been integrated and reviewed; this file remains a standalone Markdown draft.
 
 ## 6. Suggested Paper Declaration
 
-> **AI Use Declaration.** The team used OpenAI ChatGPT/Codex, WorkBuddy 5.9.2 (DeepSeek-V4.1-Flash-1017) and DeepSeek Harness (DSH, deepseek-flash) as auxiliary tools during problem analysis, modeling discussions, formula and code checks, data and result auditing, drafting and editing, and limited web research. Suggestions and outputs underwent iterative review, tests where applicable, and revisions in the AI-assisted workflow. The team assumes responsibility for independently reviewing and approving the final modeling decisions, code, results, citations, interpretations, and submitted paper. AI-assisted checks are not a substitute for that human review. Details of the tools, representative interactions, and adoption of their outputs are provided in the accompanying AI Tool Usage Details document.
+> **AI Use Declaration.** The team used OpenAI ChatGPT/Codex, WorkBuddy 5.9.2 (DeepSeek-V4.1-Flash-1017), DeepSeek Harness (DSH, deepseek-flash) and CodeBuddy (DeepSeek-V4.1-Flash) as auxiliary tools during problem analysis, modeling discussions, formula and code checks, data and result auditing, drafting and editing, and limited web research. Suggestions and outputs underwent iterative review, tests where applicable, and revisions in the AI-assisted workflow. The team assumes responsibility for independently reviewing and approving the final modeling decisions, code, results, citations, interpretations, and submitted paper. AI-assisted checks are not a substitute for that human review. Details of the tools, representative interactions, and adoption of their outputs are provided in the accompanying AI Tool Usage Details document.
 
 This paragraph is an optional supplementary declaration. Article 4 of the 2026 AI regulation requires a detailed disclosure; it does not expressly require AI-using teams to place a separate statement after the references. Article 5 requires a statement after the references for teams that did not use AI, which does not apply here. Article 6 requires in-text marking of AI-generated content and an AI-tool reference entry.
 
@@ -253,21 +303,23 @@ The entries below use the tool information and dates currently recorded in Secti
 
 `[3] DeepSeek Harness (DSH), deepseek-flash, DeepSeek, November 27-29, 2026.`
 
+`[4] CodeBuddy, DeepSeek-V4.1-Flash, Tencent Technology (Shenzhen) Company Limited, November 29, 2026.`
+
 ## 8. Basis and Scope
 
-This disclosure was prepared from the project files and the accessible session records of the three tools associated with this workspace as of November 29, 2026. It is a team-review draft, not a claim that every conversation across other accounts, applications, or devices has been inspected. The team should reconcile it with the final paper, all members' tool use, and the organizer's latest instructions before submission.
+This disclosure was prepared from the project files and the accessible session records of the four tools associated with this workspace as of November 29, 2026. It is a team-review draft, not a claim that every conversation across other accounts, applications, or devices has been inspected. The team should reconcile it with the final paper, all members' tool use, and the organizer's latest instructions before submission.
 
 **Organizer materials reviewed:** APMCM Artificial Intelligence Tool Usage Regulation, published November 4, 2026, Saikr notice 50212 (https://m.saikr.com/contest/notice_detail/50212); 2026 APMCM Contest Rules, APMCM 2026 No. 07 (October 2026). Articles 6-7 of the 2026 AI regulation require in-text markers, an AI-tool reference entry, and a PDF at submission named "AI工具使用详情". The PDF must cover tool names and versions, purposes and application stages, key interaction records (important prompts and replies), and adopted content and human modifications. The announcement provides no fixed form or Word template and does not specify a language for interaction records. English explanations with original Chinese quotations are used here to preserve the record accurately. This is a team-prepared document, not an official template. The 2026 general rules require anonymous submissions; check the current portal for the upload location.
 
-The records consulted for this document include the WorkBuddy and DSH session archives for the same project directory in addition to the Codex archive. Section 9 states how the three archives relate and what each of them contains.
+The records consulted for this document include the WorkBuddy and DSH session archives for the same project directory in addition to the Codex archive. Section 9 states how the four archives relate and what each of them contains.
 
 ## 9. Supplementary Record Notes
 
 - **Scope of the review.** All conversation threads recorded for this workspace between November 25 and November 29, 2026 were inspected for this document. Threads that contain only automatic tool-approval assessments, and threads belonging to unrelated projects, contain no team modeling, coding, or writing prompts and were therefore not used as interaction records. This is a scope statement for this workspace; it is not evidence about other accounts, editors, or devices.
 - **Long-session handling.** Several working sessions exceeded the model context window and were compacted during the contest. The excerpts above come from the retained records of those sessions and may omit intermediate turns; the team should rely on them as representative evidence, not as a complete transcript.
-- **Local scripts are not the formal results.** Interface and audit scripts executed in this workspace, together with their intermediate outputs, were retired once the code team's deliverables were synchronised through the repository. They are disclosed as checking evidence only. The formal implementation, the ten-heat backtests, and every number reported in the paper belong to the code team's repository records, and the team must confirm them before submission.
+- **Local scripts are not the formal results.** Interface and audit scripts executed in this workspace (other than the adopted Q1–Q3 implementation documented in Section 4), together with their intermediate outputs, were retired once the deliverables were synchronised through the repository. They are disclosed as checking evidence only. The formal implementation, the ten-heat backtests, and every number reported in the paper belong to the code team's repository records, and the team must confirm them before submission.
 - **Division of labour.** The team worked as three members (modeling, coding, paper). Each tool produced drafts, comparisons, and checks for all three roles; none of them replaced the members' decisions on the final model, parameters, code acceptance, or paper wording.
 - **How this document was produced.** This disclosure was itself drafted and revised with AI assistance (OpenAI ChatGPT/Codex and WorkBuddy) from the workspace records, with team feedback and edits, including the instruction that original Chinese quotations be preserved untranslated and explicitly marked instead of being rendered into English. WorkBuddy's model was confirmed by the team as DeepSeek-V4.1-Flash-1017; the remaining OpenAI model-history check is recorded in Section 5.
-- **Three separate archives.** Codex sessions are kept in the editor's own session archive; WorkBuddy sessions are kept in the assistant's project directory keyed by the workspace path; DSH sessions are kept by the harness for the same project directory. All three archives were read for this document. They overlap in time (November 27-29, 2026) but not in content: the Codex sessions produced the modeling documents and the paper-facing material, the WorkBuddy sessions produced the independent reviews, and the DSH sessions produced the adopted Q1–Q3 implementation, backtests and consistency checks; this disclosure was drafted with Codex and WorkBuddy assistance.
-- **The archives are not a transcript.** All three tools retain exportable session logs. If a full transcript is requested, the team must export from all three applications, because no archive contains the others' sessions.
+- **Four separate archives.** Codex sessions are kept in the editor's own session archive; WorkBuddy sessions are kept in the assistant's project directory keyed by the workspace path; DSH sessions are kept by the harness for the same project directory; CodeBuddy sessions are kept in that application's project archive. All three archives were read for this document. They overlap in time (November 27-29, 2026) but not in content: the Codex sessions produced the modeling documents and the paper-facing material, the WorkBuddy sessions produced the independent reviews, and the DSH sessions produced the adopted Q1–Q3 implementation, backtests and consistency checks; this disclosure was drafted with Codex and WorkBuddy assistance.
+- **The archives are not a transcript.** All four tools retain exportable session logs. If a full transcript is requested, the team must export from all four applications, because no archive contains the others' sessions.
 - **Items still open.** The completion items listed in Section 5 remain open, in particular the OpenAI model-history and use-period checks, in-text AI markers in the paper, and the check of the submission portal's filename and upload requirements. WorkBuddy's model confirmation is complete. Section 4 will be updated by the team to describe the final adopted content and human modifications before PDF export.
