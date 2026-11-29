@@ -106,7 +106,17 @@ results/q1/    精选的现行指标、冻结配置、索引与历史验证证�
 
 ### 问题3
 
-任务是利用光谱预测滞后烟气，并进行整体或分组模型组合和十炉泛化验证。**尚无正式交付结果。** Q1 使用两侧观测的离线重建不能直接作为实时特征；后续需要独立的因果预处理和按炉次隔离的验证。
+任务是利用光谱预测滞后烟气，并进行整体或分组模型组合和十炉泛化验证。**方案已评估并裁剪，实施尚未开始。**
+
+| 项目 | 方案要点 |
+|---|---|
+| 主模型 | 光谱 24 公共带 + 5 秒因果历史 + 氧耗状态，直方图梯度提升树；整体与同网格组按 75%/25% 组合 |
+| 两个对照 | SU 整体单模型；SUG（加入已到达烟气历史、预测有符号增量） |
+| 提前量 | 必做 20 s 与 Q2 弱常数任务（逐折重算 16.5/8.25 s）；8/12/16/30 s 为次要扫描 |
+| 评价 | 十炉留出；MAE/RMSE、条件域与全合法域覆盖、PB 技能分数；前导零段只作事后评分边界 |
+| 已做的裁剪 | 核心 160 次树拟合先跑通；PLS、岭回归、峰区面积等列为暂不实施（见文档第 0 节） |
+
+**结果查阅：** [建模文档](docs/建模文档/Q3_建模文档.md)（含实施优先级、停止规则与风险）。
 
 ### 复现
 
@@ -141,7 +151,7 @@ python scripts/run_q1.py --data "path/to/current/Data" --output results/reproduc
 - S1 主方案、S2 对照；保持低干预检测、有限跨度恢复和显式无效域。
 - 仓库发布副本已执行完整Q1两次，15项一致性比较全部通过，确认指标与run13一致；见 [发布验证记录](docs/repository_validation.json)。验证使用既有依赖，全新环境安装和跨机器一致性未获验证。
 - 真实核验与署名保留在原文档；本文不改判历史验收。
-- Q2/Q3、最终论文和提交包尚未完成。
+- Q2 已交付（`run6f`，待复核）；Q3 方案已评估裁剪、待实施；最终论文和提交包尚未完成。
 
 ## English Version
 
@@ -215,7 +225,7 @@ Full models, audit tables, and per-target predictions are regenerated rather tha
 
 ### Question 3
 
-Real-time spectrum-based gas prediction, model combination, and validation across all ten heats are planned. **No formal Q3 delivery is claimed.** Offline Q1 interpolation uses observations on both sides and cannot be reused directly as a causal online feature pipeline.
+Real-time spectrum-based gas prediction, model combination, and validation across all ten heats are planned. **The design has been reviewed and staged; implementation has not started.** The main model uses 24 common spectral bands with a 5 s causal history plus oxygen state in a histogram gradient-boosted tree, with a 75/25 mix of the pooled and same-grid-group models. Two controls are a pooled-only SU model and a gas-assisted SUG model that predicts a signed increment from arrived gas readings. Core tasks are a 20 s horizon and a Q2 weak-constant task (16.5/8.25 s recomputed per fold); 8/12/16/30 s sweeps are secondary. Evaluation uses ten-heat leave-one-out with MAE/RMSE, conditional and full-domain coverage, and a persistence skill score. PLS, ridge diagnostics and peak-area extensions are deferred (see §0 of the [modeling document](docs/建模文档/Q3_建模文档.md)).
 
 ### Reproduce
 
