@@ -212,38 +212,23 @@ results/q1/    精选的现行指标、冻结配置、索引与历史验证证�
 
 ### 问题3
 
+任务是利用光谱预测滞后烟气，并进行整体或分组模型组合和十炉泛化验证。**首轮核心已完成：主模型由团队确认改为 SUG（读取已到达烟气历史），SU 降为诊断。**
 
-
-任务是利用光谱预测滞后烟气，并进行整体或分组模型组合和十炉泛化验证。**首轮核心已实施（十折 × 2 气体 × 2 任务），结论是“只有加入已到达烟气才有效”。**
-
-- 条件域宏平均：SU（光谱+氧耗）技能 −0.45（CO₂）/ −0.69（CO），不如保持值 PB；SUG（加已到达烟气）技能 +0.36，逐炉为正。
+- 条件域宏平均：SUG 技能 +0.36（CO₂/CO，H=20 与 Q2 两任务一致）；SU 技能 −0.45/−0.69，不如保持值 PB。
 - 消融：G（仅烟气）加光谱降 4.9%（CO₂）/ 6.1%（CO）；U（仅氧耗）加光谱基本无增量。
 - 同网格组修正（25%）与整体模型差异很小，无稳定收益。
-- 跨度扫描（SUG）：8/12/16/30 s 的技能 +0.34—+0.41，宏 MAE 随跨度增大但技能不衰减。
-- 详见 [回传包](results/q3/run1_core/Q3_FEEDBACK.md) 与 [结果说明](results/q3/README.md)。
+- 跨度扫描（SUG）：8/12/16/30 s 技能 +0.34—+0.41，MAE 随跨度增大但技能不衰减。
+- 逐点预测资产已导出，160 组指标复算一致。
 
-
-
-
-
-| 项目 | 方案要点 |
-
+| 项目 | 最终口径 |
 |---|---|
+| 主模型 | SUG：24 公共带光谱 + 5 秒因果历史 + 氧耗 + 已到达烟气历史；预测有符号增量，整体/同组 75%/25 |
+| 诊断对照 | SU（无烟气）；PB 保持值基线 |
+| 提前量 | 20 s 核心 + Q2 弱常数（逐折 16.5/8.25 s）；8/12/16/30 s 扫描已完成 |
+| 评价 | 十炉留出、条件域/全合法域、MAE/RMSE、覆盖、PB 技能 |
+| 暂不实施 | PLS、岭回归、24/48 带、峰区面积 |
 
-| 主模型 | 光谱 24 公共带 + 5 秒因果历史 + 氧耗状态，直方图梯度提升树；整体与同网格组按 75%/25% 组合 |
-
-| 两个对照 | SU 整体单模型；SUG（加入已到达烟气历史、预测有符号增量） |
-
-| 提前量 | 必做 20 s 与 Q2 弱常数任务（逐折重算 16.5/8.25 s）；8/12/16/30 s 为次要扫描 |
-
-| 评价 | 十炉留出；MAE/RMSE、条件域与全合法域覆盖、PB 技能分数；前导零段只作事后评分边界 |
-
-| 已做的裁剪 | 核心 160 次树拟合先跑通；PLS、岭回归、峰区面积等列为暂不实施（见文档第 0 节） |
-
-
-
-**结果查阅：** [建模文档](docs/建模文档/Q3_建模文档.md)（含实施优先级、停止规则与风险）。
-
+**结果查阅：** [结果页](docs/交付说明/Q3_结果页.md) · [回传包](results/q3/run1_core/Q3_FEEDBACK.md) · [建模文档](docs/建模文档/Q3_建模文档.md)
 
 
 ### 复现
@@ -302,19 +287,12 @@ python scripts/run_q1.py --data "path/to/current/Data" --output results/reproduc
 
 ### 当前状态
 
-
-
-- 已确定选 B，当前正式实现范围为 Q1。
-
-- S1 主方案、S2 对照；保持低干预检测、有限跨度恢复和显式无效域。
-
-- 仓库发布副本已执行完整Q1两次，15项一致性比较全部通过，确认指标与run13一致；见 [发布验证记录](docs/repository_validation.json)。验证使用既有依赖，全新环境安装和跨机器一致性未获验证。
-
-- 真实核验与署名保留在原文档；本文不改判历史验收。
-- 全题（Q1—Q3）自动复核确认：见 [复核确认](docs/验收与核查/全题复核确认_20261129.md)；这是自动复核，不是人工签核。
-
-- Q2 已交付（`run6f`，待复核）；Q3 首轮核心已实施（十折、两任务、U/G 消融），结果见 [回传包](results/q3/run1_core/Q3_FEEDBACK.md)；待团队确认是否改以 SUG 为主模型。最终论文和提交包尚未完成。
-
+- 选 B；Q1、Q2、Q3 均已完成交付级实现（Q1/Q2 待团队复核，Q3 首轮核心完成）。
+- Q1：S1 主方案、S2 对照；两次完整运行 15 项一致性通过；见 [发布验证记录](docs/repository_validation.json)。
+- Q2：十炉交付 `run6f`、复跑 `run6g` 一致；时延弱可辨识，采用常数基线；见 [交付说明](docs/交付说明/Q2_交付说明.md)。
+- Q3：主模型已确认改为 **SUG**，SU 降为诊断；十折、消融、8–30 s 扫描与逐点资产完成；见 [结果页](docs/交付说明/Q3_结果页.md)。
+- 全题自动复核确认见 [复核确认](docs/验收与核查/全题复核确认_20261129.md)（自动复核，非人工签核）。
+- 最终论文与提交包尚未完成。
 
 
 ## English Version
@@ -459,18 +437,15 @@ Full models, audit tables, and per-target predictions are regenerated rather tha
 
 ### Question 3
 
+Real-time spectrum-based gas prediction, model combination, and ten-heat generalization are implemented at a first-core level. **The team confirmed switching the main model to SUG (with arrived gas history); SU is kept as a diagnostic.**
 
-
-Real-time spectrum-based gas prediction, model combination, and validation across all ten heats are planned. **A first ten-fold core implementation is complete: only the gas-assisted model improves on persistence.**
-
-- Conditional-domain macro MAE: SU (spectra + oxygen) scores −0.45 (CO₂) / −0.69 (CO) skill, worse than persistence; SUG (with arrived gas) scores +0.36 and is positive on every heat.
+- Conditional-domain macro: SUG skill +0.36 (CO₂ and CO; consistent on the 20 s and Q2 tasks); SU scores −0.45/−0.69 and is worse than persistence.
 - Ablation: adding spectra to gas-only improves MAE by 4.9% (CO₂) and 6.1% (CO); adding spectra to oxygen-only adds little.
 - The 25% same-grid group correction is close to the pooled model with no stable gain.
-- Horizon sweep (SUG): skill stays at +0.34 to +0.41 from 8 s to 30 s while MAE grows with the horizon.
-- See the [feedback package](results/q3/run1_core/Q3_FEEDBACK.md) and [results guide](results/q3/README.md).
+- Horizon sweep (SUG): skill stays +0.34 to +0.41 from 8 s to 30 s while MAE grows with the horizon.
+- Per-point assets are exported and 160 metric rows recompute exactly.
 
-The main model uses 24 common spectral bands with a 5 s causal history plus oxygen state in a histogram gradient-boosted tree, with a 75/25 mix of the pooled and same-grid-group models. Two controls are a pooled-only SU model and a gas-assisted SUG model that predicts a signed increment from arrived gas readings. Core tasks are a 20 s horizon and a Q2 weak-constant task (16.5/8.25 s recomputed per fold); 8/12/16/30 s sweeps are secondary. Evaluation uses ten-heat leave-one-out with MAE/RMSE, conditional and full-domain coverage, and a persistence skill score. PLS, ridge diagnostics and peak-area extensions are deferred (see §0 of the [modeling document](docs/建模文档/Q3_建模文档.md)).
-
+**Outputs:** [results page](docs/交付说明/Q3_结果页.md) · [feedback](results/q3/run1_core/Q3_FEEDBACK.md) · [modeling document](docs/建模文档/Q3_建模文档.md)
 
 
 ### Reproduce
@@ -511,9 +486,9 @@ Omit `--repeat` for a single run. The output directory must be new or empty. The
 
 ### Status
 
-
-
-A full Q1–Q3 review confirmation (automated, not a human sign-off) is available at [review confirmation](docs/验收与核查/全题复核确认_20261129.md).
-
-Q1 is the implemented scope, with S1 primary and S2 as a comparator. The repository copy completed two full Q1 runs and passed all 15 consistency comparisons; confirmation metrics match run13. See the [release validation record](docs/repository_validation.json). Existing dependencies were used; fresh-install and cross-environment reproducibility remain unverified. Historical reviews and signatures remain unchanged. Q2/Q3, the final paper, and the submission package are not complete.
-
+- Problem B selected; Q1, Q2 and Q3 all have delivery-level implementations (Q1/Q2 awaiting team sign-off; Q3 first core complete).
+- Q1: S1 primary with S2 comparator; two full runs passed 15 consistency checks ([release validation](docs/repository_validation.json)).
+- Q2: ten-heat delivery `run6f`, rerun `run6g` matches; delay is weakly identifiable with a constant baseline ([delivery note](docs/交付说明/Q2_交付说明.md)).
+- Q3: the team confirmed switching the main model to **SUG**, keeping SU as a diagnostic; ten-fold evaluation, ablations, 8–30 s sweep and per-point assets are complete ([results page](docs/交付说明/Q3_结果页.md)).
+- Full Q1–Q3 review confirmation: [review confirmation](docs/验收与核查/全题复核确认_20261129.md) (automated, not a human sign-off).
+- Final paper and submission package are not complete.
