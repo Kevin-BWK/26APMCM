@@ -13,8 +13,9 @@ from pyxlsb import open_workbook
 import q1_rules as R
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-_input_path = Path(os.environ.get("APMCM_DATA_DIR", "data/raw"))
-INPUT_DIR = (_input_path if _input_path.is_absolute() else PROJECT_ROOT / _input_path).resolve()
+INPUT_DIR = Path(os.environ.get(
+    "APMCM_DATA",
+    PROJECT_ROOT.parent / "2026 APMCM Problems" / "2026 APMCM Problem B" / "Data"))
 
 
 def read_heat(filename, n_wav=2047):

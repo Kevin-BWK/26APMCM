@@ -1,11 +1,15 @@
 # -*- coding: utf-8 -*-
 """Q2 数据读取：序号、累积氧耗、CO2、CO 四列（十炉显式清单）。"""
+import os
 from pathlib import Path
 
 import numpy as np
 import pyxlsb
 
-DATA = Path(r'E:\26亚太\2026 APMCM Problems\2026 APMCM Problem B\Data')
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATA = Path(os.environ.get(
+    "APMCM_DATA",
+    PROJECT_ROOT.parent / "2026 APMCM Problems" / "2026 APMCM Problem B" / "Data"))
 FILES = {
     1: "Attachment 1. Heat No. 6B03205.xlsb",
     2: "Attachment 2. Heat No. 6B03206.xlsb",
