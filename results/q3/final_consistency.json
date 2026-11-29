@@ -23,7 +23,7 @@
     {
       "check": "docs_count",
       "pass": true,
-      "detail": "15"
+      "detail": "16"
     },
     {
       "check": "local_links",
@@ -106,7 +106,32 @@
       "detail": ""
     },
     {
+      "check": "remote_readme_no_stale",
+      "pass": true,
+      "detail": ""
+    },
+    {
       "check": "remote_readme_bilingual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "q3_page_fair_control",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "q3_doc_fair_control",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "q2_flow_bins",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "remote_readme_fair",
       "pass": true,
       "detail": ""
     }

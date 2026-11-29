@@ -70,7 +70,7 @@ add('q3_sweep_numbers', abs(swm('co2', 30.0) - 1.135) < 1e-3 and abs(swm('co', 8
 
 q3doc = (ROOT / 'docs/建模文档/Q3_建模文档.md').read_text(encoding='utf-8')
 add('q3_main_model_sug', '主模型为读取已到达烟气的 SUG' in q3doc)
-add('q3_su_diagnostic', 'SU 保留为“仅光谱可得的诊断”' in q3doc)
+add('q3_su_diagnostic', '诊断对照' in q3doc and 'SU（光谱＋氧耗，不读烟气）' in q3doc)
 add('q3_doc_has_sweep', '跨度扫描（SUG 主模型' in q3doc)
 
 # 5 配置版本
@@ -104,8 +104,14 @@ add('remote_q3_metrics', remote('results/q3/run1_core/metrics.csv') is not None)
 add('remote_q3_sweep', remote('results/q3/run3_sweep/sweep.csv') is not None)
 add('remote_q3_page', remote('docs/交付说明/Q3_结果页.md') is not None)
 readme = remote('README.md') or ''
-add('remote_readme_q3', '首轮核心已实施' in readme and '跨度扫描（SUG）' in readme)
+add('remote_readme_q3', '主模型已确认改为 **SUG**' in readme and '跨度扫描（SUG）' in readme)
+add('remote_readme_no_stale', '待团队确认是否改以 SUG' not in readme)
 add('remote_readme_bilingual', '## English Version' in readme)
+add('q3_page_fair_control', 'SUG_noSpec' in q3p)
+add('q3_doc_fair_control', '光谱特征没有显示稳定增量' in q3doc)
+q2doc = (ROOT / 'docs/建模文档/Q2_建模文档.md').read_text(encoding='utf-8')
+add('q2_flow_bins', '流量分档描述' in q2doc)
+add('remote_readme_fair', 'SUG_noSpec' in readme)
 
 out = {"checks": checks, "all_pass": all(c["pass"] for c in checks)}
 (ROOT / 'results/q3/final_consistency.json').write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding='utf-8')
