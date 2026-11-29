@@ -106,7 +106,14 @@ results/q1/    精选的现行指标、冻结配置、索引与历史验证证�
 
 ### 问题3
 
-任务是利用光谱预测滞后烟气，并进行整体或分组模型组合和十炉泛化验证。**方案已评估并裁剪，实施尚未开始。**
+任务是利用光谱预测滞后烟气，并进行整体或分组模型组合和十炉泛化验证。**首轮核心已实施（十折 × 2 气体 × 2 任务），结论是“只有加入已到达烟气才有效”。**
+
+- 条件域宏平均：SU（光谱+氧耗）技能 −0.45（CO₂）/ −0.69（CO），不如保持值 PB；SUG（加已到达烟气）技能 +0.36，逐炉为正。
+- 消融：G（仅烟气）加光谱降 4.9%（CO₂）/ 6.1%（CO）；U（仅氧耗）加光谱基本无增量。
+- 同网格组修正（25%）与整体模型差异很小，无稳定收益。
+- 详见 [回传包](results/q3/run1_core/Q3_FEEDBACK.md) 与 [结果说明](results/q3/README.md)。
+
+
 
 | 项目 | 方案要点 |
 |---|---|
@@ -151,7 +158,7 @@ python scripts/run_q1.py --data "path/to/current/Data" --output results/reproduc
 - S1 主方案、S2 对照；保持低干预检测、有限跨度恢复和显式无效域。
 - 仓库发布副本已执行完整Q1两次，15项一致性比较全部通过，确认指标与run13一致；见 [发布验证记录](docs/repository_validation.json)。验证使用既有依赖，全新环境安装和跨机器一致性未获验证。
 - 真实核验与署名保留在原文档；本文不改判历史验收。
-- Q2 已交付（`run6f`，待复核）；Q3 方案已评估裁剪、待实施；最终论文和提交包尚未完成。
+- Q2 已交付（`run6f`，待复核）；Q3 首轮核心已实施（十折、两任务、U/G 消融），结果见 [回传包](results/q3/run1_core/Q3_FEEDBACK.md)；待团队确认是否改以 SUG 为主模型。最终论文和提交包尚未完成。
 
 ## English Version
 
@@ -225,7 +232,14 @@ Full models, audit tables, and per-target predictions are regenerated rather tha
 
 ### Question 3
 
-Real-time spectrum-based gas prediction, model combination, and validation across all ten heats are planned. **The design has been reviewed and staged; implementation has not started.** The main model uses 24 common spectral bands with a 5 s causal history plus oxygen state in a histogram gradient-boosted tree, with a 75/25 mix of the pooled and same-grid-group models. Two controls are a pooled-only SU model and a gas-assisted SUG model that predicts a signed increment from arrived gas readings. Core tasks are a 20 s horizon and a Q2 weak-constant task (16.5/8.25 s recomputed per fold); 8/12/16/30 s sweeps are secondary. Evaluation uses ten-heat leave-one-out with MAE/RMSE, conditional and full-domain coverage, and a persistence skill score. PLS, ridge diagnostics and peak-area extensions are deferred (see §0 of the [modeling document](docs/建模文档/Q3_建模文档.md)).
+Real-time spectrum-based gas prediction, model combination, and validation across all ten heats are planned. **A first ten-fold core implementation is complete: only the gas-assisted model improves on persistence.**
+
+- Conditional-domain macro MAE: SU (spectra + oxygen) scores −0.45 (CO₂) / −0.69 (CO) skill, worse than persistence; SUG (with arrived gas) scores +0.36 and is positive on every heat.
+- Ablation: adding spectra to gas-only improves MAE by 4.9% (CO₂) and 6.1% (CO); adding spectra to oxygen-only adds little.
+- The 25% same-grid group correction is close to the pooled model with no stable gain.
+- See the [feedback package](results/q3/run1_core/Q3_FEEDBACK.md) and [results guide](results/q3/README.md).
+
+The main model uses 24 common spectral bands with a 5 s causal history plus oxygen state in a histogram gradient-boosted tree, with a 75/25 mix of the pooled and same-grid-group models. Two controls are a pooled-only SU model and a gas-assisted SUG model that predicts a signed increment from arrived gas readings. Core tasks are a 20 s horizon and a Q2 weak-constant task (16.5/8.25 s recomputed per fold); 8/12/16/30 s sweeps are secondary. Evaluation uses ten-heat leave-one-out with MAE/RMSE, conditional and full-domain coverage, and a persistence skill score. PLS, ridge diagnostics and peak-area extensions are deferred (see §0 of the [modeling document](docs/建模文档/Q3_建模文档.md)).
 
 ### Reproduce
 
