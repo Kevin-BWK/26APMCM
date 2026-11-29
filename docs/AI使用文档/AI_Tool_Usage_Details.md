@@ -158,10 +158,19 @@ Context: The assistant had begun revising documents while reviewing them; the te
 
 ### Code-side Interactions (DSH, added November 29, 2026)
 
-These excerpts come from the DSH session archive for the same project directory. The convention is unchanged: original Chinese wording, no translation, partial excerpts only. Context lines are added so that a short prompt remains intelligible.
+These excerpts come from the DSH session archive for the same project directory. The convention is unchanged: original Chinese wording, no translation, partial excerpts only. Context lines are added so that a short prompt remains intelligible. Where a verbatim reply is not preserved in the retained record, the entry gives the recorded outcome instead and says so.
+
+**Evaluation before implementation - conversation "Q3 review", November 29, 2026.**  
+Context: the code hand placed a first Q3 design in the modeling document and asked for an assessment before any implementation.
+
+**Prompt excerpt - Original wording (Chinese):**
+> Q3初版方案已放在建模文档，评估并做必要修改
+
+**Reply excerpt - Original wording (Chinese):**
+> 结论：方法可行、算力可行，但按原文全量实施不现实，必须裁剪。
 
 **Main-model decision - conversation "Q3 main model", November 29, 2026.**  
-Context: the code hand was asked whether to switch the Q3 main model from SU to SUG after the ten-fold results; the reply was a numbered decision, not a default.
+Context: after the ten-fold results, the code hand was asked whether to switch the Q3 main model from SU to SUG; the reply was a numbered decision, not a default.
 
 **Prompt excerpt - Original wording (Chinese):**
 > 1、修改
@@ -172,41 +181,33 @@ Context: the code hand was asked whether to switch the Q3 main model from SU to 
 **Reply excerpt - Original wording (Chinese):**
 > 按决定执行：主模型改为 SUG（SU 降为诊断），并按计划补 8/12/16/30 s 跨度扫描。
 
-**Fair-control requirement - conversation "Q3 review", November 29, 2026.**  
-Context: reviewer objections (missing SUG_overall, unfair spectral ablation) were submitted to the code hand, who required an assessment and a minimal safe plan before any edit.
+**Minimal-change paper guide - conversation "paper revision", November 29, 2026.**  
+Context: the paper was already drafted; the code hand fixed the revision scope before any rewrite.
 
 **Prompt excerpt - Original wording (Chinese):**
-> 后面这些建议一并评估，推荐能保证良性修改的情况下的最省事方案
+> 基于本次修改，针对论文撰写给出修改指南（论文已基本写好），修改量尽量小，指出关键修改
 
 **Reply excerpt - Original wording (Chinese):**
-> 五条都成立，而且大多是“从已有产物重算 + 补一段文字”，不用改模型、不用重训主流程。
+> 核心原则：只改 5 处，不重写结构，不动 Q1。
 
-**Patch-or-not judgement - conversation "Q2 delay", November 29, 2026.**  
-Context: the Q2 fourth sub-question was criticized as empty; the code hand asked whether a patch was necessary.
+**Document must equal the frozen configuration - Q1, November 27, 2026.**  
+Context: the modeling document still described proposal-stage settings while the delivered configuration had already been frozen; the code hand rejected the mismatch.
 
 **Prompt excerpt - Original wording (Chinese):**
-> 评估是否有修补的必要
+> 全部改为实际的，即已冻结/交付的口径
 
-**Reply excerpt - Original wording (Chinese):**
-> 需要补，但只能补“回答方式”，补不出 τ(q)。
+**Outcome (not a verbatim reply).** The Q1 modeling document was rewritten to the frozen configuration (S1 as the main model, κ=8, an 11-frame detection window and span 2) and the document-to-configuration alignment check reported 17/17. The requirement came from the code hand's own acceptance review, not from the assistant.
 
-**Consistency audit - conversation "README", November 29, 2026.**  
-Context: the code hand checked the repository state rather than accepting the reported status.
-
-**Prompt excerpt - Original wording (Chinese):**
-> readme是不是没改，记得统一
-
-**Reply excerpt - Original wording (Chinese):**
-> README 确实没统一，已修正。
-
-**Review-and-push decision - conversation "Q3 review", November 29, 2026.**  
-Context: the code hand replaced a paper-draft request with a review-and-push task.
+**Option decision on the detection rule - Q2, November 28, 2026.**  
+Context: two candidate screening rules were presented after a boundary case exposed flank damage; the code hand chose one.
 
 **Prompt excerpt - Original wording (Chinese):**
-> 不用做论文草稿，你做一个复核确认就行，然后推送
+> 1、同意
 
-**Reply excerpt - Original wording (Chinese):**
-> 复核确认已完成并推送。
+**Prompt excerpt (same decision, next line) - Original wording (Chinese):**
+> 2、B
+
+**Outcome (not a verbatim reply).** The step-1 fixes were accepted and option B was implemented: a two-pass screening whose second pass only clears contaminated background and never adds suspects. An earlier variant that took the second pass as final had raised real suspects (heat 1 CO 15→21); the intersection version removed spurious suspects on heats 5 and 6 (CO 2→0 and 4→2) without adding new ones, and all 11 boundary cases passed.
 
 ## 4. Adopted Content and Human Review
 
