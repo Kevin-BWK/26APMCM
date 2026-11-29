@@ -215,8 +215,9 @@ results/q1/    精选的现行指标、冻结配置、索引与历史验证证�
 任务是利用光谱预测滞后烟气，并进行整体或分组模型组合和十炉泛化验证。**首轮核心已完成：主模型由团队确认改为 SUG（读取已到达烟气历史），SU 降为诊断。**
 
 - 条件域宏平均：SUG 技能 +0.36（CO₂/CO，H=20 与 Q2 两任务一致）；SU 技能 −0.45/−0.69，不如保持值 PB。
-- 消融：G（仅烟气）加光谱降 4.9%（CO₂）/ 6.1%（CO）；U（仅氧耗）加光谱基本无增量。
-- 同网格组修正（25%）与整体模型差异很小，无稳定收益。
+- **公平对照**（同结构去光谱，SUG_noSpec）：光谱使 MAE 略升 4.1%（CO₂）/ 3.8%（CO），未显示稳定增量；先前 4.9%/6.1% 的差混入了氧耗与组合结构，不能归因于光谱。
+- 组合：γ=0/0.25/0.5/1 → CO₂ 0.870/0.867/0.875/0.924；γ=1 明显变差，25% 无稳定收益。
+- 弱折：CO、Q2 任务、10 号炉技能 +0.108，仍为正但接近失效边界。
 - 跨度扫描（SUG）：8/12/16/30 s 技能 +0.34—+0.41，MAE 随跨度增大但技能不衰减。
 - 逐点预测资产已导出，160 组指标复算一致。
 
@@ -440,8 +441,9 @@ Full models, audit tables, and per-target predictions are regenerated rather tha
 Real-time spectrum-based gas prediction, model combination, and ten-heat generalization are implemented at a first-core level. **The team confirmed switching the main model to SUG (with arrived gas history); SU is kept as a diagnostic.**
 
 - Conditional-domain macro: SUG skill +0.36 (CO₂ and CO; consistent on the 20 s and Q2 tasks); SU scores −0.45/−0.69 and is worse than persistence.
-- Ablation: adding spectra to gas-only improves MAE by 4.9% (CO₂) and 6.1% (CO); adding spectra to oxygen-only adds little.
-- The 25% same-grid group correction is close to the pooled model with no stable gain.
+- **Fair control** (same structure without spectra, SUG_noSpec): spectra raise MAE by 4.1% (CO₂) and 3.8% (CO), so no stable gain is shown; the earlier 4.9%/6.1% difference mixed in oxygen and the combination structure.
+- Combination: γ=0/0.25/0.5/1 gives 0.870/0.867/0.875/0.924 (CO₂); γ=1 is clearly worse and 25% has no stable gain.
+- Weak fold: CO, Q2 task, heat 10, skill +0.108 — still positive but close to the failure boundary.
 - Horizon sweep (SUG): skill stays +0.34 to +0.41 from 8 s to 30 s while MAE grows with the horizon.
 - Per-point assets are exported and 160 metric rows recompute exactly.
 
