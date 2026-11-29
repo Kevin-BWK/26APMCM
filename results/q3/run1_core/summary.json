@@ -1,0 +1,270 @@
+{
+  "co2": {
+    "H20": {
+      "SU_mix": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 1.904470277161473,
+          "worst_MAE": 2.923167399257817,
+          "mean_skill": -0.44602804268460206,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 1.9004731982027838,
+          "worst_MAE": 2.923167399257817,
+          "mean_skill": -0.44650939943157797,
+          "NA_folds": null
+        }
+      },
+      "SU_overall": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 1.952791242866383,
+          "worst_MAE": 2.952399442712137,
+          "mean_skill": -0.4826068291520212,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 1.948746702655556,
+          "worst_MAE": 2.952399442712137,
+          "mean_skill": -0.48309579096253746,
+          "NA_folds": null
+        }
+      },
+      "SUG_mix": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 0.866684123090695,
+          "worst_MAE": 1.639665012402911,
+          "mean_skill": 0.35929381565993795,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 0.8652139653078995,
+          "worst_MAE": 1.639665012402911,
+          "mean_skill": 0.3591561956863287,
+          "NA_folds": null
+        }
+      },
+      "PB": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 1.3367801916109845,
+          "worst_MAE": 2.22195020746888,
+          "mean_skill": 0.0,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 1.334023422814271,
+          "worst_MAE": 2.22195020746888,
+          "mean_skill": 0.0,
+          "NA_folds": null
+        }
+      }
+    },
+    "Q2": {
+      "SU_mix": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 1.8466040008350078,
+          "worst_MAE": 2.866983568443946,
+          "mean_skill": -0.7203427853789004,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 1.8417527137318586,
+          "worst_MAE": 2.866983568443946,
+          "mean_skill": -0.7210156313647097,
+          "NA_folds": null
+        }
+      },
+      "SU_overall": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 1.8883020190621487,
+          "worst_MAE": 2.8878745658779272,
+          "mean_skill": -0.7582353841407523,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 1.883492228963308,
+          "worst_MAE": 2.8878745658779272,
+          "mean_skill": -0.7589108927032889,
+          "NA_folds": null
+        }
+      },
+      "SUG_mix": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 0.7229056622308958,
+          "worst_MAE": 1.451174270158813,
+          "mean_skill": 0.35579954657678164,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 0.7212295837858249,
+          "worst_MAE": 1.451174270158813,
+          "mean_skill": 0.3557288878649724,
+          "NA_folds": null
+        }
+      },
+      "PB": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 1.1119000813824187,
+          "worst_MAE": 2.018532235939643,
+          "mean_skill": 0.0,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 1.109018253426312,
+          "worst_MAE": 2.018532235939643,
+          "mean_skill": 0.0,
+          "NA_folds": null
+        }
+      }
+    }
+  },
+  "co": {
+    "H20": {
+      "SU_mix": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 4.942471743298086,
+          "worst_MAE": 8.70729811082611,
+          "mean_skill": -0.6925917364643448,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 4.820186344581138,
+          "worst_MAE": 8.435032651063446,
+          "mean_skill": -0.6949888348878653,
+          "NA_folds": null
+        }
+      },
+      "SU_overall": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 4.911180348023024,
+          "worst_MAE": 8.8266010528311,
+          "mean_skill": -0.7083680885794037,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 4.7848842000211365,
+          "worst_MAE": 8.551440555544941,
+          "mean_skill": -0.710942534899624,
+          "NA_folds": null
+        }
+      },
+      "SUG_mix": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 1.9104800594437712,
+          "worst_MAE": 3.8894675312708475,
+          "mean_skill": 0.36096985137754434,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 1.8743847041942452,
+          "worst_MAE": 3.8894675312708475,
+          "mean_skill": 0.35799468897685943,
+          "NA_folds": null
+        }
+      },
+      "PB": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 2.927744284200871,
+          "worst_MAE": 4.9059944751381215,
+          "mean_skill": 0.0,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 2.8589659615686918,
+          "worst_MAE": 4.9059944751381215,
+          "mean_skill": 0.0,
+          "NA_folds": null
+        }
+      }
+    },
+    "Q2": {
+      "SU_mix": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 4.884185064457907,
+          "worst_MAE": 8.662272325447587,
+          "mean_skill": -2.765379672613438,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 4.701361720942064,
+          "worst_MAE": 8.259414470147023,
+          "mean_skill": -2.7721495875025766,
+          "NA_folds": null
+        }
+      },
+      "SU_overall": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 4.872577523822853,
+          "worst_MAE": 8.825200400852966,
+          "mean_skill": -2.8264878302130607,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 4.685153987456046,
+          "worst_MAE": 8.41747118298453,
+          "mean_skill": -2.8342484557988685,
+          "NA_folds": null
+        }
+      },
+      "SUG_mix": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 0.8449424396607024,
+          "worst_MAE": 2.072163004662896,
+          "mean_skill": 0.3826102134414495,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 0.8209637393953892,
+          "worst_MAE": 2.06344204465882,
+          "mean_skill": 0.3788256589126483,
+          "NA_folds": null
+        }
+      },
+      "PB": {
+        "cond": {
+          "folds": 10,
+          "macro_MAE": 1.3342157806847235,
+          "worst_MAE": 2.628140161725067,
+          "mean_skill": 0.0,
+          "NA_folds": null
+        },
+        "full": {
+          "folds": 10,
+          "macro_MAE": 1.2878919954130752,
+          "worst_MAE": 2.6140482573726542,
+          "mean_skill": 0.0,
+          "NA_folds": null
+        }
+      }
+    }
+  }
+}

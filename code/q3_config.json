@@ -1,0 +1,39 @@
+{
+  "config_version": "q3-step0-2026-11-29",
+  "purpose": "问题三（Q3）规则与参数唯一来源；不改 Q1/Q2 已冻结配置",
+  "data": {
+    "dt": 0.5,
+    "saturation_value": 65535,
+    "common_band_nm": [340.535, 1023.303],
+    "n_bands": 24,
+    "detect_history_frames": 10,
+    "kappa": 8.0,
+    "min_neighbors": 4,
+    "mad_factor": 1.4826,
+    "s_min": 1e-06,
+    "history_frames": 11,
+    "start_frame": 11
+  },
+  "labels": {
+    "q2_run": "results/q2/run6f_deliver_20261128_190345",
+    "q2_windows": "results/q2/run4b_dev_20261128_190208/delay_windows.csv",
+    "H_fixed": 20.0,
+    "H_grid": [8.0, 12.0, 16.0, 20.0, 30.0],
+    "dev_heats": [1, 2, 5, 6],
+    "min_delay_s": 0.5
+  },
+  "model": {
+    "max_iter": 150,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 30,
+    "l2_regularization": 1.0,
+    "random_state": 20261126
+  },
+  "mix": {"gamma": 0.25},
+  "split": {
+    "heats": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "grids": {"A": [1, 2, 3, 4], "B": [5, 6, 7, 8, 9, 10]}
+  },
+  "eval": {"start_s": 5.0}
+}

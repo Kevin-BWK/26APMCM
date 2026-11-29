@@ -1,0 +1,562 @@
+[
+  {
+    "heat": 1,
+    "gas": "co2",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11646,
+    "n_test": 1428,
+    "b": 0.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 1,
+    "gas": "co2",
+    "task": "Q2",
+    "H": 16.5,
+    "n_train": 11709,
+    "n_test": 1435,
+    "b": 0.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 13,
+      "median": 16.5
+    }
+  },
+  {
+    "heat": 1,
+    "gas": "co",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11633,
+    "n_test": 1414,
+    "b": 47.5,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 1,
+    "gas": "co",
+    "task": "Q2",
+    "H": 8.25,
+    "n_train": 11849,
+    "n_test": 1438,
+    "b": 47.5,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 12,
+      "median": 8.25
+    }
+  },
+  {
+    "heat": 2,
+    "gas": "co2",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11814,
+    "n_test": 1260,
+    "b": 0.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 2,
+    "gas": "co2",
+    "task": "Q2",
+    "H": 13.75,
+    "n_train": 11931,
+    "n_test": 1273,
+    "b": 0.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 2,
+      "n_windows": 8,
+      "median": 13.75
+    }
+  },
+  {
+    "heat": 2,
+    "gas": "co",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11787,
+    "n_test": 1260,
+    "b": 46.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 2,
+    "gas": "co",
+    "task": "Q2",
+    "H": 8.5,
+    "n_train": 11994,
+    "n_test": 1283,
+    "b": 46.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 2,
+      "n_windows": 6,
+      "median": 8.5
+    }
+  },
+  {
+    "heat": 3,
+    "gas": "co2",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11712,
+    "n_test": 1362,
+    "b": 38.5,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 3,
+    "gas": "co2",
+    "task": "Q2",
+    "H": 16.5,
+    "n_train": 11775,
+    "n_test": 1369,
+    "b": 38.5,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 13,
+      "median": 16.5
+    }
+  },
+  {
+    "heat": 3,
+    "gas": "co",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11691,
+    "n_test": 1356,
+    "b": 47.5,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 3,
+    "gas": "co",
+    "task": "Q2",
+    "H": 8.25,
+    "n_train": 11907,
+    "n_test": 1380,
+    "b": 47.5,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 12,
+      "median": 8.25
+    }
+  },
+  {
+    "heat": 4,
+    "gas": "co2",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11709,
+    "n_test": 1365,
+    "b": 21.5,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 4,
+    "gas": "co2",
+    "task": "Q2",
+    "H": 16.5,
+    "n_train": 11772,
+    "n_test": 1372,
+    "b": 21.5,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 13,
+      "median": 16.5
+    }
+  },
+  {
+    "heat": 4,
+    "gas": "co",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11678,
+    "n_test": 1369,
+    "b": 50.5,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 4,
+    "gas": "co",
+    "task": "Q2",
+    "H": 8.25,
+    "n_train": 11894,
+    "n_test": 1393,
+    "b": 50.5,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 12,
+      "median": 8.25
+    }
+  },
+  {
+    "heat": 5,
+    "gas": "co2",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 12351,
+    "n_test": 723,
+    "b": 0.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 5,
+    "gas": "co2",
+    "task": "Q2",
+    "H": 17.0,
+    "n_train": 12405,
+    "n_test": 729,
+    "b": 0.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 2,
+      "n_windows": 9,
+      "median": 17.0
+    }
+  },
+  {
+    "heat": 5,
+    "gas": "co",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 12323,
+    "n_test": 724,
+    "b": 16.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 5,
+    "gas": "co",
+    "task": "Q2",
+    "H": 9.0,
+    "n_train": 12521,
+    "n_test": 746,
+    "b": 16.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 2,
+      "n_windows": 9,
+      "median": 9.0
+    }
+  },
+  {
+    "heat": 6,
+    "gas": "co2",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11782,
+    "n_test": 1292,
+    "b": 0.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 6,
+    "gas": "co2",
+    "task": "Q2",
+    "H": 16.5,
+    "n_train": 11845,
+    "n_test": 1299,
+    "b": 0.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 2,
+      "n_windows": 9,
+      "median": 16.5
+    }
+  },
+  {
+    "heat": 6,
+    "gas": "co",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11755,
+    "n_test": 1292,
+    "b": 47.5,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 6,
+    "gas": "co",
+    "task": "Q2",
+    "H": 7.5,
+    "n_train": 11980,
+    "n_test": 1317,
+    "b": 47.5,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 2,
+      "n_windows": 9,
+      "median": 7.5
+    }
+  },
+  {
+    "heat": 7,
+    "gas": "co2",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11570,
+    "n_test": 1504,
+    "b": 0.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 7,
+    "gas": "co2",
+    "task": "Q2",
+    "H": 16.5,
+    "n_train": 11633,
+    "n_test": 1511,
+    "b": 0.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 13,
+      "median": 16.5
+    }
+  },
+  {
+    "heat": 7,
+    "gas": "co",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11548,
+    "n_test": 1499,
+    "b": 55.5,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 7,
+    "gas": "co",
+    "task": "Q2",
+    "H": 8.25,
+    "n_train": 11764,
+    "n_test": 1523,
+    "b": 55.5,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 12,
+      "median": 8.25
+    }
+  },
+  {
+    "heat": 8,
+    "gas": "co2",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11752,
+    "n_test": 1322,
+    "b": 0.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 8,
+    "gas": "co2",
+    "task": "Q2",
+    "H": 16.5,
+    "n_train": 11815,
+    "n_test": 1329,
+    "b": 0.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 13,
+      "median": 16.5
+    }
+  },
+  {
+    "heat": 8,
+    "gas": "co",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11729,
+    "n_test": 1318,
+    "b": 0.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 8,
+    "gas": "co",
+    "task": "Q2",
+    "H": 8.25,
+    "n_train": 11945,
+    "n_test": 1342,
+    "b": 0.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 12,
+      "median": 8.25
+    }
+  },
+  {
+    "heat": 9,
+    "gas": "co2",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11666,
+    "n_test": 1408,
+    "b": 0.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 9,
+    "gas": "co2",
+    "task": "Q2",
+    "H": 16.5,
+    "n_train": 11729,
+    "n_test": 1415,
+    "b": 0.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 13,
+      "median": 16.5
+    }
+  },
+  {
+    "heat": 9,
+    "gas": "co",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11640,
+    "n_test": 1407,
+    "b": 15.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 9,
+    "gas": "co",
+    "task": "Q2",
+    "H": 8.25,
+    "n_train": 11856,
+    "n_test": 1431,
+    "b": 15.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 12,
+      "median": 8.25
+    }
+  },
+  {
+    "heat": 10,
+    "gas": "co2",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11664,
+    "n_test": 1410,
+    "b": 0.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 10,
+    "gas": "co2",
+    "task": "Q2",
+    "H": 16.5,
+    "n_train": 11727,
+    "n_test": 1417,
+    "b": 0.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 13,
+      "median": 16.5
+    }
+  },
+  {
+    "heat": 10,
+    "gas": "co",
+    "task": "H20",
+    "H": 20.0,
+    "n_train": 11639,
+    "n_test": 1408,
+    "b": 49.0,
+    "constant": {
+      "kind": "fixed",
+      "H": 20.0
+    }
+  },
+  {
+    "heat": 10,
+    "gas": "co",
+    "task": "Q2",
+    "H": 8.25,
+    "n_train": 11855,
+    "n_test": 1432,
+    "b": 49.0,
+    "constant": {
+      "kind": "q2_constant",
+      "sources": 3,
+      "n_windows": 12,
+      "median": 8.25
+    }
+  }
+]

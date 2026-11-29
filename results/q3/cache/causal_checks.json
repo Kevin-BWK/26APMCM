@@ -1,0 +1,36 @@
+[
+  {
+    "check": "band_integral_constant",
+    "pass": true,
+    "value": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ]
+    ]
+  },
+  {
+    "check": "band_gap_missing",
+    "pass": true,
+    "value": [
+      [
+        NaN,
+        NaN,
+        5.0,
+        5.0
+      ]
+    ]
+  },
+  {
+    "check": "future_spectrum_no_leak",
+    "pass": true,
+    "k": 300
+  },
+  {
+    "check": "future_oxygen_no_leak",
+    "pass": true,
+    "k": 300
+  }
+]

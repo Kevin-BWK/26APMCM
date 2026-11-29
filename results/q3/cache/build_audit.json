@@ -1,0 +1,102 @@
+[
+  {
+    "band_valid_frac": 0.9394579670948839,
+    "full_band_frac": 0.4793779580797836,
+    "feature_finite_frac_current": 0.9394579670948839,
+    "heat": 1,
+    "n": 1479,
+    "suspect_points": 32272,
+    "suspect_frac": 0.010659574376724395,
+    "elapsed_s": 19.4
+  },
+  {
+    "band_valid_frac": 0.956998474446987,
+    "full_band_frac": 0.5339435545385202,
+    "feature_finite_frac_current": 0.956998474446987,
+    "heat": 2,
+    "n": 1311,
+    "suspect_points": 15539,
+    "suspect_frac": 0.005790319557522553,
+    "elapsed_s": 17.6
+  },
+  {
+    "band_valid_frac": 0.9603974994102382,
+    "full_band_frac": 0.5145081387119603,
+    "feature_finite_frac_current": 0.9603974994102382,
+    "heat": 3,
+    "n": 1413,
+    "suspect_points": 4810,
+    "suspect_frac": 0.001662972516699736,
+    "elapsed_s": 18.5
+  },
+  {
+    "band_valid_frac": 0.9587734741784038,
+    "full_band_frac": 0.5211267605633803,
+    "feature_finite_frac_current": 0.9587734741784038,
+    "heat": 4,
+    "n": 1420,
+    "suspect_points": 10945,
+    "suspect_frac": 0.0037653866530890276,
+    "elapsed_s": 18.3
+  },
+  {
+    "band_valid_frac": 0.958763440860215,
+    "full_band_frac": 0.6090322580645161,
+    "feature_finite_frac_current": 0.958763440860215,
+    "heat": 5,
+    "n": 775,
+    "suspect_points": 14053,
+    "suspect_frac": 0.008858281986226894,
+    "elapsed_s": 9.9
+  },
+  {
+    "band_valid_frac": 0.9149602879126334,
+    "full_band_frac": 0.5063291139240507,
+    "feature_finite_frac_current": 0.9149602879126334,
+    "heat": 6,
+    "n": 1343,
+    "suspect_points": 93625,
+    "suspect_frac": 0.0340563401901917,
+    "elapsed_s": 17.4
+  },
+  {
+    "band_valid_frac": 0.9622990353697749,
+    "full_band_frac": 0.5665594855305466,
+    "feature_finite_frac_current": 0.9622990353697749,
+    "heat": 7,
+    "n": 1555,
+    "suspect_points": 14621,
+    "suspect_frac": 0.004593342622016063,
+    "elapsed_s": 19.9
+  },
+  {
+    "band_valid_frac": 0.9590920126244235,
+    "full_band_frac": 0.6037873270211216,
+    "feature_finite_frac_current": 0.9590920126244235,
+    "heat": 8,
+    "n": 1373,
+    "suspect_points": 28195,
+    "suspect_frac": 0.010031912119097779,
+    "elapsed_s": 17.7
+  },
+  {
+    "band_valid_frac": 0.9582190998400731,
+    "full_band_frac": 0.5969842357779301,
+    "feature_finite_frac_current": 0.9582190998400731,
+    "heat": 9,
+    "n": 1459,
+    "suspect_points": 31023,
+    "suspect_frac": 0.010387490946981708,
+    "elapsed_s": 19.0
+  },
+  {
+    "band_valid_frac": 0.9646360939995436,
+    "full_band_frac": 0.5913757700205339,
+    "feature_finite_frac_current": 0.9646360939995436,
+    "heat": 10,
+    "n": 1461,
+    "suspect_points": 17808,
+    "suspect_frac": 0.005954524525799763,
+    "elapsed_s": 18.8
+  }
+]
