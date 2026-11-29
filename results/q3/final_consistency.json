@@ -1,0 +1,115 @@
+{
+  "checks": [
+    {
+      "check": "docs_subdir_建模文档",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "docs_subdir_方案与决策",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "docs_subdir_验收与核查",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "docs_subdir_交付说明",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "docs_count",
+      "pass": true,
+      "detail": "15"
+    },
+    {
+      "check": "local_links",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "q1_doc_alignment",
+      "pass": true,
+      "detail": "17"
+    },
+    {
+      "check": "q2_doc_alignment",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "check": "q3_page_numbers",
+      "pass": true,
+      "detail": "[0.867, 1.91]"
+    },
+    {
+      "check": "q3_sweep_numbers",
+      "pass": true,
+      "detail": "[1.135, 0.807]"
+    },
+    {
+      "check": "q3_main_model_sug",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "q3_su_diagnostic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "q3_doc_has_sweep",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "q2_config_version",
+      "pass": true,
+      "detail": "q2-step1-2026-11-28b"
+    },
+    {
+      "check": "q3_config_version",
+      "pass": true,
+      "detail": "q3-step0-2026-11-29"
+    },
+    {
+      "check": "no_stale_paths",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "remote_q3_doc",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "remote_q3_metrics",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "remote_q3_sweep",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "remote_q3_page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "remote_readme_q3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "remote_readme_bilingual",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "all_pass": true
+}
