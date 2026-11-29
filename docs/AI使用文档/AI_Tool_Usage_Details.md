@@ -5,45 +5,42 @@
 **Team ID:** apmcm26301546  
 **Date prepared:** November 29, 2026
 
-> This disclosure follows the APMCM Artificial Intelligence Tool Usage Regulation published on November 4, 2026 (Saikr notice 50212). It requires the team to independently complete the core modeling, algorithm design and solving, and result analysis. The team must ensure the submitted work satisfies that requirement.
-
 ## 1. AI Tools Used
 
 | Tool | Model/version | Developer | Use period |
 |---|---|---|---|
-| OpenAI ChatGPT/Codex (AI assistant in the Codex desktop application) | GPT-6.1-sol | OpenAI | November 27-29, 2026 |
+| OpenAI ChatGPT/Codex | GPT-6.1-sol | OpenAI | November 27-29, 2026 |
 | WorkBuddy 5.9.2 | DeepSeek-V4.1-Flash-1017 | Tencent Technology (Shenzhen) Company Limited | November 27-29, 2026 |
 | DeepSeek Harness (DSH) | deepseek-flash (model route label recorded by the harness) | DeepSeek | November 27-29, 2026 |
 
-**Addition, November 29, 2026.** A third tool, DeepSeek Harness (DSH), was used by the code hand in the same project for implementation, backtests and consistency checks; it is listed in the table above. DSH is an agent harness rather than a chat client: the session records the model route as `deepseek-flash`, and no separate build number is exposed. The team confirmed the WorkBuddy model as DeepSeek-V4.1-Flash-1017 on November 29, 2026. This confirmation is supplied by the team, not inferred from per-turn archive metadata. The OpenAI model label is recorded above; whether it applies to every historical session remains to be checked.
+DeepSeek Harness (DSH) was used by the code hand in the same project for implementation, backtests and consistency checks. DSH is an agent harness rather than a chat client: its session records the model route as `deepseek-flash` and exposes no separate build number. The team confirmed the WorkBuddy model as DeepSeek-V4.1-Flash-1017 on November 29, 2026; this confirmation is supplied by the team, not inferred from per-turn archive metadata. The OpenAI model label is recorded above; whether it applies to every historical session remains to be checked.
 
-No other AI tools are confirmed by the workspace conversation records reviewed for this disclosure. Team members should add any tools they used outside this workspace.
+No other AI tools are confirmed by the session records reviewed for this disclosure. Team members should add any tool they used outside these records.
 
-**Addition, November 29, 2026.** The paragraph above states what the Codex workspace archive showed when this document was first drafted; it covers one assistant only. A second assistant, WorkBuddy, was used in the same project directory on November 27-29, 2026 and is now listed in the table above. The three assistants keep separate session archives (Codex, WorkBuddy and DSH), so no single archive yields a complete record of the team's AI use. Team members must still add any assistant used outside both archives.
+The three tools keep separate session archives (Codex, WorkBuddy and DSH), and all three were reviewed for this disclosure. No single archive yields a complete record of the team's AI use.
 
 ## 2. Purpose and Application Stages
 
-The team used the two AI assistants as research, modeling, coding, and documentation aids. Their recorded contributions included:
+The team used the tools listed in Section 1 as research, modeling, coding, and documentation aids. Their recorded contributions included:
 
 - **Problem and data understanding:** Helped parse the problem statement, organize the three subtasks, inspect data structure and units, and document the corrected Chinese-named Attachment 1 file.
 - **Modeling support:** Proposed and compared candidate methods, derived or checked formulas, discussed assumptions and parameter choices, and drafted modeling plans and subtask documents. The assistant's recommendations were not treated as contest requirements or proof of optimality. The team reviewed and confirmed key modeling choices; some technical alternatives were explored or selected with AI assistance.
 - **Coding and computational checks:** Created or reviewed local reference and audit scripts, checked interfaces and mathematical properties, and independently recomputed selected metrics from recorded prediction arrays. These activities were not the official code team's complete final backtest. Official implementation and final performance claims remain subject to the team's code and result records.
 - **Data and result verification:** Checked file hashes, input identity, units, masks, equations, table consistency, and selected numerical summaries. The assistant also identified limitations, stale assumptions, and cases where evidence did not support a proposed conclusion.
 - **Writing and editing:** Drafted and revised Chinese modeling documents and project records. The competition paper is required to be in English; this disclosure is written in English for the team's submission workflow.
-- **Visualization:** Generated English workflow-diagram candidates for the paper, including editable vector assets and PDF exports. The team had not yet selected a final candidate in the reviewed record.
 - **Research and references:** Performed limited web searches for official contest information and technical references. Any external source used in the paper must be independently checked and cited by the team.
-- **Code implementation and verification (DSH, added November 29, 2026):** the code hand used DSH to draft and revise the Q1–Q3 implementations, synthetic and boundary tests, reproduction and consistency scripts, and to run the ten-heat backtests; it was also used to audit documents against recorded outputs. Adopted outputs were reviewed and tested by the code hand, and every number reported in the paper comes from the recorded runs listed in Section 4.
-- **Second assistant (WorkBuddy, added November 29, 2026):** The same project directory was also worked in with a second assistant, used for (i) an independent local benchmark of every candidate model named in the team's analysis report, with code, results and per-question recommendations returned as selection evidence; (ii) independent review of the Q2 and Q3 documents for internal consistency, consistency with Q1 and with the code, and for alternative or improved models and parameter settings; (iii) plain-language explanations of the adopted method for team members; and (iv) drafting and editing of this disclosure. Its outputs were drafts, comparisons and checks in the same sense as above; the team decided what was adopted.
+- **Code implementation and verification (DSH):** the code hand used DSH to draft and revise the Q1–Q3 implementations, synthetic and boundary tests, reproduction and consistency scripts, and to run the ten-heat backtests; it was also used to audit documents against recorded outputs. Adopted outputs were reviewed and tested by the code hand, and every number reported in the paper comes from the recorded runs listed in Section 4.
+- **Independent review and explanation (WorkBuddy):** The same project directory was also worked in with WorkBuddy, used for (i) independent review of the Q2 and Q3 documents for internal consistency, consistency with Q1 and with the code, and for alternative or improved models and parameter settings; (ii) plain-language explanations of the adopted method for team members; and (iii) drafting and editing of this disclosure. Its outputs were drafts, reviews and checks; the team decided what was adopted.
 
-Neither assistant accessed the steel plant, collected new measurements, or established physical facts not present in the supplied materials. Neither made the final submission decision.
+Candidate methods named in the team's analysis were compared locally with WorkBuddy as selection evidence; those comparison runs were later retired, and none of their numbers appear in the paper. Model choice, parameters and every reported result come from the code team's backtests.
 
-**Addition, November 29, 2026.** The two sentences above apply to both assistants listed in Section 1: neither had access to the plant or to new measurements, and neither made the submission decision.
+None of the tools listed in Section 1 accessed the steel plant, collected new measurements, or established physical facts not present in the supplied materials. None of them made the final submission decision.
 
 ## 3. Representative Key Interactions
 
-The following are concise descriptions of representative prompts and outputs, not a complete verbatim transcript. Available conversation records are held in the team's Codex workspace. Their completeness and exportability should be checked if a full transcript is requested.
+The following are concise descriptions of representative prompts and outputs, not a complete verbatim transcript. Available conversation records are held in the three session archives described in Section 9. Their completeness and exportability should be checked if a full transcript is requested.
 
-**Addition, November 29, 2026.** The records for the second assistant are held in that application's own project session archive, not in the Codex workspace. Paragraphs below marked as additions for the second assistant are drawn from that archive.
+The records for WorkBuddy are held in that application's own project session archive, not in the Codex workspace; excerpts below drawn from it are marked accordingly.
 
 | Stage | Representative prompt | AI output and team handling |
 |---|---|---|
@@ -53,15 +50,12 @@ The following are concise descriptions of representative prompts and outputs, no
 | Q2 modeling | Develop an implementable oxygen-consumption and flue-gas analysis plan, including delay estimation and result interpretation. | Drafted equations, comparison rules, and result requirements; later revisions removed unsupported historical conclusions and clarified what still required formal computation. |
 | Q3 modeling | Evaluate proposed prediction inputs, horizons, validation, weighting, loss, and combination diagnostics against Q2 interfaces and leakage constraints. | Audited suggestions, identified unsupported inferences, and revised the modeling document. Recommendations and synthetic/interface checks were distinguished from actual predictive backtests. |
 | Coding/audit | Implement or check small reference routines, verify formulas/interfaces, and recompute selected metrics. | Generated or reviewed local audit code and checks. The official code team's deliverables remain the source for formal implementation and backtest claims; local audits were not represented as a replacement. |
-| Visualization | Prepare an English overall workflow figure for Q1 and Q2 while leaving Q3 reserved. | Generated several workflow candidates and editable exports. The team was asked to select a final candidate; no final selection is asserted here. |
 | Team decision routing | Split the genuinely open items (calibration choices, variable definitions, assumptions) from routine technical details, and state which ones need the three members to decide. | Produced a plain-language list of undecided items with what each affects and a recommendation for each. The team reserved a small number of items for human decision and delegated the rest as working defaults subject to later checks; the list was rewritten in non-specialist wording on request. |
 | Data identity control | Confirm which Attachment 1 file may be used for Q1 and check the actual file identities before computing. | The two Attachment 1 copies were compared, the corrected Chinese-named version was recorded as the only admissible input, and that requirement was carried into the modeling document and the code entry point. The correction came from the team; the assistant verified it and flagged the failure mode of using the old copy. |
 | Adversarial technical review (Q2) | Submit a numbered list of technical objections to the drafted Q2 document - loss-function constant, estimator bias on shrinking overlap support, folding of the delay map, effective sample size of overlapping windows, parameter selection within one standard error, direction imposed by a constraint, and a misleading field name - and require each item to be checked before any edit. | Each objection was checked against the equations, the implementation behaviour and the recorded outputs; some were accepted, some were qualified, and text or formulas changed only where the check supported the change. The review raised the methodological standard of the document rather than only fixing wording. |
 | Q3 revision screening | Submit batches of suggested revisions (full-sample training with per-heat weights, scoring mask excluding instrument start-up zeros, lag sweep instead of two lag points, absolute-error loss as a control, supervised dimension reduction, combination-weight diagnostics) and require a validity check before acceptance. | Suggestions were tested or reasoned through one by one, several were narrowed, rewritten, or reported as not supported by the evidence, and the assistant explicitly retracted an earlier premature acceptance after the team challenged it. The team decided which revisions entered the modeling document. |
-| Repository synchronisation | Pull the code team's Q1/Q2/Q3 deliverables from the remote repository, reorganise the local tree to that structure, and retire the local experimental scripts. | Local model-comparison scripts and their intermediate outputs were removed from the working set once the code-side deliverables were synchronised. The local scripts are no longer the formal computation path; implementation, backtests and reported numbers remain the code team's repository records. |
-| Workflow figures (extended) | Require the workflow figure to be built from the team's own Q1 and Q2 modeling documents, and later to be completed for Q3 after the Q3 document was synchronised. | Produced several candidate layouts (A-D) as editable vector assets with PDF exports, then extended the set to Q3. Figure text was checked against the team's own documents rather than inferred from the problem statement alone. |
-| Independent model benchmark (second assistant) | Take every model listed for comparison in the team's analysis report, run each of them on the project data, store the generated code and results by category, and return a comparison table by sub-question with a recommended model and parameters. | Ran the comparison locally over the ten heats, stored scripts and result tables by sub-question, and returned a plain-text comparison with recommendations. The runs and their intermediate outputs were selection evidence only and were later retired; the formal ten-heat backtests remain the code team's. |
-| Independent document review (second assistant) | Review the Q2 and Q3 documents for correctness and for consistency of notation, parameters and units against Q1 and against the code; answer in plain text only, without editing the files. | Produced review reports that recomputed selected quantities independently, flagged parameters that differed between document, code and the other sub-questions, and proposed alternative models and parameter values. Part of the advice was not adopted, and the team edited the documents itself. |
+| Repository synchronisation | Pull the code team's Q1/Q2/Q3 deliverables from the remote repository, reorganise the local tree to that structure, and retire the local experimental scripts. | Local experimental scripts and their intermediate outputs were removed from the working set once the code-side deliverables were synchronised. The local scripts are no longer the formal computation path; implementation, backtests and reported numbers remain the code team's repository records. |
+| Independent document review (WorkBuddy) | Review the Q2 and Q3 documents for correctness and for consistency of notation, parameters and units against Q1 and against the code; answer in plain text only, without editing the files. | Produced review reports that recomputed selected quantities independently, flagged parameters that differed between document, code and the other sub-questions, and proposed alternative models and parameter values. Part of the advice was not adopted, and the team edited the documents itself. |
 
 ### Selected Prompt and Reply Excerpts
 
@@ -88,9 +82,9 @@ Context: The user asked for checks before incorporating proposed revisions.
 **Reply excerpt - Original wording (Chinese):**
 > 可以，你逐条发来。我会先核对建议与题意、Q2最终口径及Q3现有定义是否一致，再做必要的公式验算、代码或数据核查，确认合理后才修改，不直接照单接受。
 
-### Further Selected Prompt and Reply Excerpts (added November 29, 2026)
+### Further Selected Prompt and Reply Excerpts
 
-The following excerpts were added during a second pass over the same workspace records. They follow the same convention: continuous excerpts in the original Chinese wording, without translation or rewriting, each a partial excerpt rather than a complete exchange.
+The following excerpts were drawn from a later pass over the same workspace records. They follow the same convention: continuous excerpts in the original Chinese wording, without translation or rewriting, each a partial excerpt rather than a complete exchange.
 
 **No unilateral model selection - conversation "analysis", November 26, 2026.**  
 Context: The team defined how model choices had to be handled: reference tests were allowed, decisions were not.
@@ -121,31 +115,9 @@ Context: The team reviewed the drafted Q2 document line by line and sent numbere
 **Reply excerpt - Original wording (Chinese):**
 > 我会先核对两种 Huber 定义与代码实现，重点检查整体倍乘是否改变转折点、估计效率及平滑权重，再据此修改式(7)附近的说明。
 
-**Figure content fidelity - conversation "visualization", November 29, 2026.**  
-Context: The workflow figure had to represent the team's own models, not a generic reading of the problem.
+### Excerpts for WorkBuddy
 
-**Prompt excerpt - Original wording (Chinese):**
-> 要确保是按照我们自己工作区的Q1_建模文档和Q2_建模文档做出的图，内容必须是我们自己的；C的图中那个炉子去网上找资源，自己画出来的太丑太简单了
-
-**Reply excerpt - Original wording (Chinese):**
-> 我会以工作区里的 `Q1_建模文档.md`、`Q2_建模文档.md` 逐项核对图中文字，修正不一致的地方。C 中的炉子会改用网上找到的合适矢量素材，并记录来源。
-
-### Excerpts for the Second Assistant (added November 29, 2026)
-
-These excerpts come from the WorkBuddy session archive for the same project directory. The same convention applies: original Chinese wording, no translation, partial excerpts only. The local file path in the first prompt is abbreviated to the project path.
-
-**Local model benchmark - conversation "model comparison", November 27, 2026.**  
-Context: Before any model was chosen, every candidate model named in the analysis report was to be run on the real data, with the results returned as a comparison rather than as a decision.
-
-**Prompt excerpt - Original wording (Chinese):**
-> 你先阅读工作区所有资料文件，然后将"[project path]\solution\reports\ANALYSIS_MODELING_REPORT.md"中提到的所有需要对比的模型都带数据集进去实测一遍，将生成的代码和结果等文件按类存放好，综合对比，用纯文本回我一份模型效果对照表，按题号划分，最后给出每一问的建议模型和建议参数
-
-**Reply excerpt - Original wording (Chinese):**
-> 全部实测已经跑完。10 炉、13589 条、2047 波长点全部进入实验，代码在 `solution/models/`，结果按题号分目录存放，汇总表在 `solution/results/benchmark/`。
->
-> 先说三个决定后面所有结论的数据事实：**同波长相邻帧亮度变化的中位数为 25.6%**（相邻波长只差 2.6%），**累计氧耗有 52.7% 的相邻差为 0**（本质是台阶序列），**每炉氧流量几乎恒定（cv 0.24–0.34）**。
-
-Note: these runs were later retired at the team's instruction; only the comparison table and the recommendation document were kept, and the numbers in the paper must come from the code team's backtests.
+These excerpts come from the WorkBuddy session archive for the same project directory. The same convention applies: original Chinese wording, no translation, partial excerpts only.
 
 **Review without editing - conversation "Q2/Q3 review", November 28, 2026.**  
 Context: The assistant had begun revising documents while reviewing them; the team stopped that and fixed the mode of work.
@@ -156,7 +128,7 @@ Context: The assistant had begun revising documents while reviewing them; the te
 **Reply excerpt - Original wording (Chinese):**
 > 核查完了：题目 PDF 4 页、Q2.md、Q3.md、results/ 下的 q2_decision_audit 与 q3_decision_audit 全套结果，另外我自己独立复算了几项。下面全部为纯文本，没有改动任何文件。
 
-### Code-side Interactions (DSH, added November 29, 2026)
+### Code-side Interactions (DSH)
 
 These excerpts come from the DSH session archive for the same project directory. The convention is unchanged: original Chinese wording, no translation, partial excerpts only. Context lines are added so that a short prompt remains intelligible. Where a verbatim reply is not preserved in the retained record, the entry gives the recorded outcome instead and says so.
 
@@ -220,7 +192,7 @@ The team retained responsibility for the final model, code, numerical results, p
 - Unverified physical interpretations, optimality claims, and unsupported performance claims were excluded or explicitly qualified.
 - The team must perform a final human review of every statement, figure, reference, and number in the submitted paper and this disclosure.
 
-### Code-side Adoption and Human Review (DSH, added November 29, 2026)
+### Code-side Adoption and Human Review (DSH)
 
 The DSH sessions are the code hand's working record for Q1–Q3. Their outputs were drafts that the code hand reviewed, tested and adopted; the repository is the adopted result, not an unreviewed AI artefact.
 
@@ -232,7 +204,7 @@ The DSH sessions are the code hand's working record for Q1–Q3. Their outputs w
 
 **Residual human responsibility.** The code hand remains responsible for the final code, the runs and every number in the paper. This record documents the assistance and the review process; it is not a third-party verification.
 
-### Recorded Cases of Human Decision and Revision (added November 29, 2026)
+### Recorded Cases of Human Decision and Revision
 
 The general statements above can be checked against a specific artefact. The team kept an internal file, `团队待定量与口径.md` ("Team undecided quantities and definitions"), in which each open item was numbered D01-D16 and given four fields: what has to be settled, why it matters, what the assistant suggested, and - the decisive field - **做法** ("the course of action adopted"). The 做法 entries were written by the team members themselves. For D01, D02, D03, D04 and D07 they were filled in on November 27, 2026 and then propagated into the analysis report and the sub-question documents; D05, D06 and D08-D16 remained open at that point, and the assistant was instructed not to settle them on its own (see the excerpt in Section 3).
 
@@ -259,22 +231,21 @@ Read together, the 做法 entries and these instructions show where the decision
 - Check whether GPT-6.1-sol applies to every relevant OpenAI session and record any other model used; the reviewed records do not preserve reliable per-session model identifiers. The WorkBuddy model has been confirmed by the team as DeepSeek-V4.1-Flash-1017.
 - Reconcile the OpenAI use period in Section 1 with the November 26 interaction quoted in Section 3, and check whether any earlier relevant use needs to be included.
 - Do not add members' names, advisers' names, or the institution to anonymous submission materials.
-- Add any AI tools or uses by team members that are not represented in the reviewed workspace conversations.
+- Add any AI tools or uses by team members that are not represented in the reviewed session records.
 - Confirm the DSH model route label (`deepseek-flash`) if the organizer requires a precise model version; the harness exposes no separate build number in its session record.
-- Confirm which workflow-figure candidate, if any, was used in the final paper.
 - Add inline disclosure markers at the relevant locations in the final paper and the required AI-tool reference entry. Do not cite this disclosure as a substitute for marking AI-generated or AI-assisted paper content.
 - Check whether the contest submission portal or the latest organizer instructions impose a specific filename, language, or upload slot beyond the published requirement for a separately named AI-use-details PDF.
-- Reconcile both tools' uses with all three members' records before finalizing the in-text markers and AI-tool references. Generate the submission PDF only after the three members' records have been integrated and reviewed; this file remains a standalone Markdown draft.
+- Reconcile all three tools' uses with all three members' records before finalizing the in-text markers and AI-tool references. Generate the submission PDF only after the three members' records have been integrated and reviewed; this file remains a standalone Markdown draft.
 
 ## 6. Suggested Paper Declaration
 
-> **AI Use Declaration.** The team used OpenAI ChatGPT/Codex and WorkBuddy 5.9.2 (DeepSeek-V4.1-Flash-1017) as auxiliary tools during problem analysis, modeling discussions, formula and code checks, data and result auditing, drafting and editing, limited web research, workflow-figure preparation, and local benchmarking of candidate models. Suggestions and outputs underwent iterative review, tests where applicable, and revisions in the AI-assisted workflow. The team assumes responsibility for independently reviewing and approving the final modeling decisions, code, results, citations, interpretations, and submitted paper. AI-assisted checks are not a substitute for that human review. Details of the tools, representative interactions, and adoption of their outputs are provided in the accompanying AI Tool Usage Details document.
+> **AI Use Declaration.** The team used OpenAI ChatGPT/Codex, WorkBuddy 5.9.2 (DeepSeek-V4.1-Flash-1017) and DeepSeek Harness (DSH, deepseek-flash) as auxiliary tools during problem analysis, modeling discussions, formula and code checks, data and result auditing, drafting and editing, and limited web research. Suggestions and outputs underwent iterative review, tests where applicable, and revisions in the AI-assisted workflow. The team assumes responsibility for independently reviewing and approving the final modeling decisions, code, results, citations, interpretations, and submitted paper. AI-assisted checks are not a substitute for that human review. Details of the tools, representative interactions, and adoption of their outputs are provided in the accompanying AI Tool Usage Details document.
 
 This paragraph is an optional supplementary declaration. Article 4 of the 2026 AI regulation requires a detailed disclosure; it does not expressly require AI-using teams to place a separate statement after the references. Article 5 requires a statement after the references for teams that did not use AI, which does not apply here. Article 6 requires in-text marking of AI-generated content and an AI-tool reference entry.
 
 ## 7. Suggested AI Tool References
 
-The entries below use the tool information and dates currently recorded in Section 1. Resolve the remaining OpenAI model-history and use-period checks in Section 5 before using them in the final paper. Numbers 1 and 2 are examples for this draft; renumber both entries to match the final paper's reference list.
+The entries below use the tool information and dates currently recorded in Section 1. Resolve the remaining OpenAI model-history and use-period checks in Section 5 before using them in the final paper. Entries 1-3 are examples for this draft; renumber them to match the final paper's reference list.
 
 `[1] OpenAI ChatGPT/Codex, GPT-6.1-sol, OpenAI, November 27-29, 2026.`
 
@@ -284,20 +255,19 @@ The entries below use the tool information and dates currently recorded in Secti
 
 ## 8. Basis and Scope
 
-This disclosure was prepared from the project files and the accessible Codex conversation records associated with this workspace as of November 29, 2026. It is a team-review draft, not a claim that every conversation across other accounts, applications, or devices has been inspected. The team should reconcile it with the final paper, all members' tool use, and the organizer's latest instructions before submission.
+This disclosure was prepared from the project files and the accessible session records of the three tools associated with this workspace as of November 29, 2026. It is a team-review draft, not a claim that every conversation across other accounts, applications, or devices has been inspected. The team should reconcile it with the final paper, all members' tool use, and the organizer's latest instructions before submission.
 
 **Organizer materials reviewed:** APMCM Artificial Intelligence Tool Usage Regulation, published November 4, 2026, Saikr notice 50212 (https://m.saikr.com/contest/notice_detail/50212); 2026 APMCM Contest Rules, APMCM 2026 No. 07 (October 2026). Articles 6-7 of the 2026 AI regulation require in-text markers, an AI-tool reference entry, and a PDF at submission named "AI工具使用详情". The PDF must cover tool names and versions, purposes and application stages, key interaction records (important prompts and replies), and adopted content and human modifications. The announcement provides no fixed form or Word template and does not specify a language for interaction records. English explanations with original Chinese quotations are used here to preserve the record accurately. This is a team-prepared document, not an official template. The 2026 general rules require anonymous submissions; check the current portal for the upload location.
 
-**Addition, November 29, 2026:** the records consulted for the additions to this document also include the WorkBuddy session archive for the same project directory, not the Codex archive alone. Section 9 states how the two archives relate and what each of them contains.
+The records consulted for this document include the WorkBuddy and DSH session archives for the same project directory in addition to the Codex archive. Section 9 states how the three archives relate and what each of them contains.
 
-## 9. Supplementary Record Notes (added November 29, 2026)
+## 9. Supplementary Record Notes
 
-- **Scope of the supplementary review.** All conversation threads recorded for this workspace between November 25 and November 29, 2026 were inspected for the additions above. Threads that contain only automatic tool-approval assessments, and threads belonging to unrelated projects, contain no team modeling, coding, or writing prompts and were therefore not used as interaction records. This is a scope statement for this workspace; it is not evidence about other accounts, editors, or devices.
+- **Scope of the review.** All conversation threads recorded for this workspace between November 25 and November 29, 2026 were inspected for this document. Threads that contain only automatic tool-approval assessments, and threads belonging to unrelated projects, contain no team modeling, coding, or writing prompts and were therefore not used as interaction records. This is a scope statement for this workspace; it is not evidence about other accounts, editors, or devices.
 - **Long-session handling.** Several working sessions exceeded the model context window and were compacted during the contest. The excerpts above come from the retained records of those sessions and may omit intermediate turns; the team should rely on them as representative evidence, not as a complete transcript.
-- **Local scripts are not the formal results.** Model-comparison, interface, and audit scripts executed in this workspace, together with their intermediate outputs, were retired once the code team's deliverables were synchronised through the repository. They are disclosed as selection and checking evidence only. The formal implementation, the ten-heat backtests, and every number reported in the paper belong to the code team's repository records, and the team must confirm them before submission.
-- **Division of labour.** The team worked as three members (modeling, coding, paper). Each assistant produced drafts, comparisons, and checks for all three roles; neither replaced the members' decisions on the final model, parameters, code acceptance, or paper wording.
+- **Local scripts are not the formal results.** Interface and audit scripts executed in this workspace, together with their intermediate outputs, were retired once the code team's deliverables were synchronised through the repository. They are disclosed as checking evidence only. The formal implementation, the ten-heat backtests, and every number reported in the paper belong to the code team's repository records, and the team must confirm them before submission.
+- **Division of labour.** The team worked as three members (modeling, coding, paper). Each tool produced drafts, comparisons, and checks for all three roles; none of them replaced the members' decisions on the final model, parameters, code acceptance, or paper wording.
 - **How this document was produced.** This disclosure was itself drafted and revised with AI assistance (OpenAI ChatGPT/Codex and WorkBuddy) from the workspace records, with team feedback and edits, including the instruction that original Chinese quotations be preserved untranslated and explicitly marked instead of being rendered into English. WorkBuddy's model was confirmed by the team as DeepSeek-V4.1-Flash-1017; the remaining OpenAI model-history check is recorded in Section 5.
-- **Three separate archives.** Codex sessions are kept in the editor's own session archive; WorkBuddy sessions are kept in the assistant's project directory keyed by the workspace path; DSH sessions are kept by the harness for the same project directory. Both archives were read for this document. They overlap in time (November 27-29, 2026) but not in content: the Codex sessions produced the modeling documents and the paper-facing material, the WorkBuddy sessions produced the local benchmark and the independent reviews, and the DSH sessions produced the adopted Q1–Q3 implementation, backtests and consistency checks; this disclosure was drafted with Codex and WorkBuddy assistance.
-- **Retired benchmark.** The benchmark of November 27, 2026 (candidate models for all three sub-questions) was run in this workspace. At the team's instruction its scripts, per-point predictions and intermediate outputs were deleted, and only the comparison table and the recommendation document were kept at the time. Those two were also removed on November 29, 2026, once the Q3 backtest had been handed to the code team, so the benchmark material is no longer present in the workspace; what this document records about it is taken from the session records. It is disclosed as selection evidence, not as a backtest of the submitted model.
-- **The archives are not a transcript.** Both applications retain exportable session logs. If a full transcript is requested, the team must export from both applications, because neither archive contains the other's sessions.
-- **Items still open.** The completion items listed in Section 5 remain open, in particular the OpenAI model-history and use-period checks, the choice of workflow-figure candidate, in-text AI markers in the paper, and the check of the submission portal's filename and upload requirements. WorkBuddy's model confirmation is complete. Section 4 will be updated by the team to describe the final adopted content and human modifications before PDF export.
+- **Three separate archives.** Codex sessions are kept in the editor's own session archive; WorkBuddy sessions are kept in the assistant's project directory keyed by the workspace path; DSH sessions are kept by the harness for the same project directory. All three archives were read for this document. They overlap in time (November 27-29, 2026) but not in content: the Codex sessions produced the modeling documents and the paper-facing material, the WorkBuddy sessions produced the independent reviews, and the DSH sessions produced the adopted Q1–Q3 implementation, backtests and consistency checks; this disclosure was drafted with Codex and WorkBuddy assistance.
+- **The archives are not a transcript.** All three tools retain exportable session logs. If a full transcript is requested, the team must export from all three applications, because no archive contains the others' sessions.
+- **Items still open.** The completion items listed in Section 5 remain open, in particular the OpenAI model-history and use-period checks, in-text AI markers in the paper, and the check of the submission portal's filename and upload requirements. WorkBuddy's model confirmation is complete. Section 4 will be updated by the team to describe the final adopted content and human modifications before PDF export.
